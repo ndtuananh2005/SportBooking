@@ -10,7 +10,8 @@ namespace SportBooking.Application.Auth.Dtos
         string Email,
         string PhoneNumber,
         DateTime CreatedAt,
-        string Role
+        string Role,
+        int OwnedCourtCount = 0,
+        int BookingCount = 0
         );
-    
 }

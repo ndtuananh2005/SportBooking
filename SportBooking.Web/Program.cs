@@ -40,6 +40,8 @@ builder.Services.AddScoped<IFieldService, FieldService>();
 builder.Services.AddScoped<IBookingService, BookingService>();
 builder.Services.AddScoped<IPaymentService, PaymentService>();
 
+
+
 // ----- Đăng nhập bằng cookie (cần cho Login, [Authorize]) -----
 builder.Services
     .AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
@@ -75,6 +77,10 @@ app.UseAuthentication();   // phải đứng trước UseAuthorization
 app.UseAuthorization();
 
 app.MapStaticAssets();
+
+app.MapControllerRoute(
+    name: "areas",
+    pattern: "{area:exists}/{controller=AdminAccount}/{action=Index}/{id?}");
 
 app.MapControllerRoute(
     name: "default",

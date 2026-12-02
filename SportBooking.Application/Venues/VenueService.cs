@@ -76,5 +76,9 @@ namespace SportBooking.Application.Venues
                 .Select(f => new FieldDto(f.Id, v.Name, f.Name, f.FieldType,f.IsActive ,f.ImageUrl))
                 .ToList());
 
+        public Task<VenueDto> DeleteVenueAsync(int id, CancellationToken ct = default)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

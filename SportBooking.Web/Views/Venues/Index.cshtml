@@ -124,7 +124,6 @@
 </style>
 
 <div class="container py-4">
-    <!-- Header -->
     <div class="venue-header">
         <h2 class="fw-bold mb-1">Danh sách cụm sân thể thao</h2>
         <p class="mb-0 opacity-75">
@@ -132,7 +131,6 @@
         </p>
     </div>
 
-    <!-- Danh sách sân -->
     @if (!Model.Any())
     {
         <div class="text-center py-5 bg-white rounded-4 shadow-sm">
@@ -148,7 +146,6 @@
             {
                 <div class="col">
                     <div class="card venue-card h-100">
-                        <!-- Ảnh đại diện -->
                         <div class="venue-img-wrap">
                             @if (!string.IsNullOrWhiteSpace(venue.ImageUrl))
                             {
@@ -166,7 +163,6 @@
                             </span>
                         </div>
 
-                        <!-- Thông tin sân -->
                         <div class="card-body d-flex flex-column">
                             <h5 class="venue-title" title="@venue.Name">@venue.Name</h5>
 
@@ -185,7 +181,6 @@
                                 <span>@venue.Phone</span>
                             </div>
 
-                            <!-- Footer: Giá + Nút xem chi tiết -->
                             <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
                                 <div>
                                     <small class="text-muted d-block" style="font-size: 0.78rem;">Giá tham khảo</small>

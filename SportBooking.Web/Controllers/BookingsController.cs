@@ -16,14 +16,12 @@ namespace SportBooking.Web.Controllers
             _bookingService = bookingService;
         }
 
-        // Lấy thông tin đăng nhập từ Session hiện tại
         private int? CurrentUserId => HttpContext.Session.GetInt32("UserId");
         private bool IsAdmin => string.Equals(
             HttpContext.Session.GetString("UserRole"),
             UserRole.Admin.ToString(),
             StringComparison.OrdinalIgnoreCase);
 
-        // 1. Danh sách đơn đặt sân của người dùng hiện tại
         [HttpGet]
         public async Task<IActionResult> Index(CancellationToken ct)
         {
@@ -36,7 +34,6 @@ namespace SportBooking.Web.Controllers
             return View(viewModel);
         }
 
-        // 2. Chi tiết một đơn đặt sân
         [HttpGet]
         public async Task<IActionResult> Details(int id, CancellationToken ct)
         {
@@ -50,7 +47,6 @@ namespace SportBooking.Web.Controllers
             return View(MapToViewModel(dto));
         }
 
-        // 3. Hiển thị form đặt sân (khớp với link asp-controller="Bookings" asp-action="Create" asp-route-fieldId="...")
         [HttpGet]
         public async Task<IActionResult> Create(int fieldId, DateOnly? date, CancellationToken ct)
         {
@@ -76,7 +72,6 @@ namespace SportBooking.Web.Controllers
             return View(viewModel);
         }
 
-        // 4. Xử lý submit đặt sân
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(CreateBookingViewModel model, CancellationToken ct)
@@ -111,7 +106,6 @@ namespace SportBooking.Web.Controllers
             }
         }
 
-        // 5. Endpoint JSON cho JS gọi khi người dùng đổi ngày trên form đặt sân
         [HttpGet]
         public async Task<IActionResult> BookedSlots(int fieldId, DateOnly date, CancellationToken ct)
         {
@@ -124,7 +118,6 @@ namespace SportBooking.Web.Controllers
             }));
         }
 
-        // 6. Hủy đơn đặt sân
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Cancel(int id, CancellationToken ct)
@@ -145,7 +138,6 @@ namespace SportBooking.Web.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        // 7. Cập nhật trạng thái đơn (chỉ dành cho Admin)
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> UpdateStatus(int id, BookingStatus status, CancellationToken ct)
@@ -158,7 +150,7 @@ namespace SportBooking.Web.Controllers
 
             try
             {
-                await _bookingService.UpdateStatusAsync(id, status, ct);
+                await _bookingService.UpdateStatusAsync(id, status, ct);    
                 TempData["Success"] = "Cập nhật trạng thái đơn thành công.";
             }
             catch (BusinessException ex)
@@ -204,7 +196,6 @@ namespace SportBooking.Web.Controllers
             Note = dto.Note,
             CreatedAt = dto.CreatedAt
         };
-
         public async Task<IActionResult> GetBookingHistoried(CancellationToken ct)
         {
             if (CurrentUserId == null)

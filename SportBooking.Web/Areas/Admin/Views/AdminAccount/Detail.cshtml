@@ -1,0 +1,224 @@
+﻿@model SportBooking.Web.Areas.Admin.Models.DetailsAccountViewModel
+
+@{
+    ViewData["Title"] = "Chi tiết tài khoản";
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    var initial = !string.IsNullOrWhiteSpace(Model.FullName)
+        ? Model.FullName.Trim()[0].ToString().ToUpperInvariant()
+        : "?";
+
+    var (roleClass, roleLabel) = (Model.Role ?? string.Empty).ToLowerInvariant() switch
+    {
+        "admin"    => ("role-admin", "Quản trị/Chủ sân"),
+        "customer" => ("role-customer", "Khách hàng"),
+        _          => ("role-other", Model.Role ?? "—")
+    };
+}
+
+<style>
+    :root {
+        --acc-primary: #198754;
+        --acc-primary-dark: #157347;
+        --acc-primary-soft: #e9f5ef;
+        --acc-gradient: linear-gradient(135deg, #198754 0%, #20c997 100%);
+        --acc-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        --acc-border: #e2e8f0;
+        --acc-text: #334155;
+        --acc-muted: #64748b;
+    }
+
+    .detail-header {
+        background: var(--acc-gradient);
+        color: #fff;
+        border-radius: 16px;
+        padding: 24px 28px;
+        box-shadow: 0 10px 26px rgba(25, 135, 84, 0.22);
+    }
+
+    .detail-card {
+        background: #fff;
+        border: 1px solid rgba(226, 232, 240, 0.8);
+        border-radius: 16px;
+        box-shadow: var(--acc-shadow);
+    }
+
+    .avatar-lg {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background: var(--acc-gradient);
+        color: #fff;
+        font-size: 1.75rem;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 6px 16px rgba(25, 135, 84, 0.25);
+        flex-shrink: 0;
+    }
+
+    .role-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 0.35em 0.9em;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .role-badge::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: currentColor;
+    }
+
+    .role-admin    { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+    .role-owner    { background: #e9f5ef; color: #157347; border: 1px solid #c6e6d5; }
+    .role-customer { background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; }
+    .role-other    { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
+
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.95rem 0;
+        border-bottom: 1px solid #f1f5f9;
+        gap: 1rem;
+    }
+
+    .info-row:last-child {
+        border-bottom: none;
+    }
+
+    .info-label {
+        color: var(--acc-muted);
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .info-value {
+        color: var(--acc-text);
+        font-weight: 600;
+        font-size: 0.95rem;
+        text-align: right;
+    }
+
+    .stat-box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 20px;
+        transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .stat-box:hover {
+        transform: translateY(-2px);
+        border-color: #c6e6d5;
+    }
+
+    .stat-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+    }
+</style>
+
+<div class="py-3">
+    <!-- Tiêu đề -->
+    <div class="detail-header mb-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div>
+                <h2 class="h4 fw-bold mb-1">Chi tiết tài khoản</h2>
+                <p class="mb-0 opacity-75">Thông tin hồ sơ và thống kê hoạt động của người dùng #@Model.Id</p>
+            </div>
+            <div class="d-flex gap-2">
+                <a asp-action="Index" class="btn btn-light rounded-pill px-3 fw-medium text-success">
+                    <i class="bi bi-arrow-left me-1"></i> Quay lại
+                </a>
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-light rounded-pill px-3 fw-medium">
+                    <i class="bi bi-pencil-square me-1"></i> Chỉnh sửa
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <div class="detail-card p-4 h-100">
+                <div class="d-flex align-items-center gap-3 pb-4 mb-2 border-bottom">
+                    <div class="avatar-lg">@initial</div>
+                    <div>
+                        <h3 class="h5 fw-bold text-dark mb-1">@Model.FullName</h3>
+                        <span class="role-badge @roleClass">@roleLabel</span>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span class="info-label"><i class="bi bi-hash text-success"></i> Mã tài khoản</span>
+                    <span class="info-value">#@Model.Id</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label"><i class="bi bi-envelope text-success"></i> Email</span>
+                    <span class="info-value">@Model.Email</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label"><i class="bi bi-telephone text-success"></i> Số điện thoại</span>
+                    <span class="info-value">@(string.IsNullOrWhiteSpace(Model.Phone) ? "Chưa cập nhật" : Model.Phone)</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label"><i class="bi bi-calendar3 text-success"></i> Ngày tạo</span>
+                    <span class="info-value">@Model.Ngaytao</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="detail-card p-4 h-100">
+                <h4 class="h6 fw-bold text-uppercase text-muted mb-3">Thống kê hoạt động</h4>
+
+                <div class="d-flex flex-column gap-3">
+                    <div class="stat-box d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="stat-icon bg-success-subtle text-success">
+                                <i class="bi bi-grid-3x3-gap-fill"></i>
+                            </div>
+                            <div>
+                                <div class="text-muted small">Sân con sở hữu</div>
+                                <div class="fs-4 fw-bold text-dark">@Model.OwnedCourtCount</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-box d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="stat-icon bg-primary-subtle text-primary">
+                                <i class="bi bi-calendar-check-fill"></i>
+                            </div>
+                            <div>
+                                <a class="text-decoration-none d-block stat-card-link"
+                                   asp-area=""
+                                   asp-controller="Bookings"
+                                   asp-action="GetBookingHistoried"
+                                   >
+                                    <div class="text-muted small">Lịch đã đặt</div>
+                                    <div class="fs-4 fw-bold text-dark">@Model.BookingCount</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

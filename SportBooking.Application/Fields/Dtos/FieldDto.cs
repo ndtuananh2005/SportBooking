@@ -11,7 +11,7 @@ namespace SportBooking.Application.Fields.Dtos
         string Name,
         FieldType FieldType,
         bool isActive,
-        string ImageUrl
+        string? ImageUrl
         );
     
 }

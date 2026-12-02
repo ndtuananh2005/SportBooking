@@ -77,10 +77,7 @@ namespace SportBooking.Application.Auth
             }
             catch (DbUpdateException )
             {
-                //var realError = ex.InnerException?.Message ?? ex.Message;
-                //throw new Exception($"Lỗi thực sự từ DB là: {realError}");
                throw new ConflictException("Đăng ký không thành công");
-
             }
 
             return ToDto(user);
@@ -99,15 +96,49 @@ namespace SportBooking.Application.Auth
 
             return ToDto(user);
         }
-        private static UserDto ToDto(User u) => new(u.Id, u.FullName, u.Email, u.Phone, u.CreatedAt, u.Role.ToString());
+        private static UserDto ToDto(User u) => new(u.Id, u.FullName, u.Email, u.Phone, u.CreatedAt, u.Role.ToString(), u.Venues.Count(), u.Bookings.Count());
 
         public async Task<UserDto?> Profile(int userId, CancellationToken ct = default)
         {
-            var userprofile = await _context.Users.FirstOrDefaultAsync(x => x.Id == userId);
+            var userprofile = await _context.Users
+                                        .AsNoTracking()
+                                        .Where(x => x.Id == userId)
+                                        .Select(x => new UserDto(
+                                            x.Id,
+                                            x.FullName,
+                                            x.Email,
+                                            x.Phone,
+                                            x.CreatedAt,
+                                            x.Role.ToString(),
+                                            x.Venues.Count(),
+                                            x.Bookings.Count()
+                                        ))
+                                        .FirstOrDefaultAsync(ct);
 
             if (userprofile == null) throw new NotFoundException($"Không tìm thấy tài khoản id #{userId} ");
 
-            return ToDto(userprofile);
+            return userprofile;
+        }
+
+        public async Task<IReadOnlyList<UserDto>> GetAllUserAsync(CancellationToken ct = default)
+        {
+            var users = await _context.Users
+                            .AsNoTracking()
+                            .OrderBy(u => u.FullName)
+                            .Select(u => new { u.Id, u.FullName, u.Email, u.Phone, u.CreatedAt, u.Role ,u.Venues, u.Bookings})
+                            .ToListAsync(ct);
+
+                return users
+                    .Select(u => new UserDto(u.Id, u.FullName, u.Email, u.Phone, u.CreatedAt, u.Role.ToString(), u.Venues.Count(), u.Bookings.Count()))
+                    .ToList();
+            }
+
+        public async Task DeleteAccAsync(int userId, CancellationToken ct = default)
+        {
+            var current_user = await _context.Users.FirstOrDefaultAsync(x => x.Id == userId,ct) ?? throw new NotFoundException("Không tìm thấy tài khoản");
+            _context.Users.Remove(current_user);
+
+            await _context.SaveChangesAsync();
         }
     }
 }

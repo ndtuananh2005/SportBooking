@@ -80,6 +80,53 @@ namespace SportBooking.Web.Controllers
             HttpContext.Session.Clear();
             return RedirectToAction("Index", "Home");
         }
+        public int? currentUser => HttpContext.Session.GetInt32("UserId");
+        [HttpGet]
+        public IActionResult ChangePassword()
+        {
+            return View(new ChangePasswordViewModel());
+        }
 
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ChangePassword(ChangePasswordViewModel model, CancellationToken ct)
+        {
+            if (!ModelState.IsValid)
+                return View(model);
+
+            if (currentUser == null)
+            {
+                TempData["Error"] = "Vui lòng đăng nhập để thao tác.";
+                return RedirectToAction("Login");
+            }
+
+            try
+            {
+                await _authService.ChangePasswordAsync(
+                    currentUser.Value,
+                    model.currentpass,
+                    model.newpass,
+                    ct);
+
+                HttpContext.Session.Clear(); 
+                TempData["Success"] = "Thay đổi mật khẩu thành công, vui lòng đăng nhập lại.";
+                return RedirectToAction("Login");
+            }
+            catch (BusinessException ex)
+            {
+                ModelState.AddModelError(string.Empty, ex.Message);
+                return View(model);
+            }
+            catch (NotFoundException ex)
+            {
+                TempData["Error"] = ex.Message;
+                return RedirectToAction("Login");
+            }
+            catch (Exception)
+            {
+                TempData["Error"] = "Thao tác không thành công do có lỗi trong quá trình xử lý.";
+                return View(model);
+            }
+        }
     }
 }

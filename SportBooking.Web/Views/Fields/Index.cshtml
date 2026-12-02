@@ -86,7 +86,6 @@
 </style>
 
 <div class="container py-4">
-    <!-- Thanh điều hướng quay lại -->
     <div class="d-flex justify-content-between align-items-center mb-3">
         <a href="javascript:history.back()" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
             <i class="bi bi-arrow-left me-1"></i> Quay lại
@@ -103,7 +102,6 @@
         }
     </div>
 
-    <!-- Header -->
     <div class="price-header">
         <h2 class="fw-bold mb-1">
             <i class="bi bi-tags-fill me-2"></i>Bảng giá theo khung giờ
@@ -113,7 +111,6 @@
         </p>
     </div>
 
-    <!-- Nội dung bảng giá -->
     @if (!priceList.Any())
     {
         <div class="text-center py-5 bg-white rounded-4 shadow-sm">

@@ -10,8 +10,8 @@ namespace SportBooking.Application.Common.Interfaces
         Stream content,
         string originalFileName,
         string folder,
-        CancellationToken cancellationToken = default);
+        CancellationToken ct = default);
 
-        Task DeleteImageAsync(string url, CancellationToken cancellationToken = default);
+        Task DeleteImageAsync(string url, CancellationToken ct = default);
     }
 }

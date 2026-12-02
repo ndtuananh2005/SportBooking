@@ -12,23 +12,23 @@ namespace SportBooking.Web.Controllers
         {
             _ctx = ctx;
         }
-        public async Task<IActionResult> Index(int id)
+  
+        public async Task<IActionResult> Index(int id, CancellationToken ct)
         {
-            var model = await _ctx.GetAllAsync(id);
-            if(model == null)
+            var prices = await _ctx.GetFieldPricesAsync(id, ct);
+
+            var viewModel = prices.Select(f => new FieldPricesViewModel
             {
-                return NotFound();
-            }
-            var viewmodel = model.FieldPrices.Select(x => new FieldPricesViewModel
-            {
-                Id = x.Id,
-                FieldId = x.FieldId,
-                StartTime = x.StartTime,
-                EndTime = x.EndTime,
-                Price = x.Price
+                Id = f.Id,
+                FieldId = f.FieldId,
+                StartTime = f.StartTime,
+                EndTime = f.EndTime,
+                DayType = f.DayType,
+                Price = f.Price
             }).ToList();
 
-            return View(viewmodel);
+            ViewBag.FieldId = id;
+            return View(viewModel);
         }
     }
 }

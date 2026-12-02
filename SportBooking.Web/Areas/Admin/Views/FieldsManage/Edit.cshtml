@@ -1,0 +1,94 @@
+﻿@model SportBooking.Web.Areas.Admin.Models.AdminFieldsViewModel
+
+@{
+    ViewData["Title"] = "Chỉnh sửa sân con";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h4 class="fw-bold mb-1">Chỉnh sửa thông tin sân</h4>
+        <small class="text-muted">Thuộc cụm sân: <span class="fw-semibold text-dark">@Model.VenueName</span></small>
+    </div>
+    <a class="btn btn-outline-secondary" asp-area="Admin" asp-action="Index">
+        <i class="bi bi-arrow-left me-1"></i> Quay lại danh sách
+    </a>
+</div>
+
+<div class="card border-0 shadow-sm">
+    <div class="card-body p-4">
+        <form asp-area="Admin" asp-action="Edit" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="id" />
+            <input type="hidden" asp-for="VenueName" />
+
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger py-2" role="alert"></div>
+
+            <div class="row g-4">
+                <div class="col-md-8">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Cụm sân lớn</label>
+                        <input type="text" class="form-control bg-light" value="@Model.VenueName" readonly />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="FieldName" class="form-label fw-semibold">Tên sân</label>
+                        <input asp-for="FieldName" class="form-control" placeholder="Ví dụ: Sân 5A, Sân 7B..." />
+                        <span asp-validation-for="FieldName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="FieldType" class="form-label fw-semibold">Loại sân</label>
+                        <input asp-for="FieldType" class="form-control" placeholder="Ví dụ: Sân 5, Sân 7, Sân 11..." />
+                        <span asp-validation-for="FieldType" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ImageUrl" class="form-label fw-semibold">Đường dẫn hình ảnh (URL)</label>
+                        <input asp-for="ImageUrl" id="imageUrlInput" class="form-control" placeholder="https://... hoặc /images/..." />
+                        <span asp-validation-for="ImageUrl" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-check form-switch mt-3">
+                        <input asp-for="isActive" class="form-check-input" type="checkbox" role="switch" id="isActiveSwitch" />
+                        <label class="form-check-label fw-semibold" for="isActiveSwitch">
+                            Đang hoạt động (cho phép đặt sân)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Ảnh xem trước</label>
+                    <div class="border rounded-3 p-2 bg-light text-center">
+                        <img id="imagePreview"
+                             src="@(string.IsNullOrEmpty(Model.ImageUrl) ? "/images/no-image.png" : Model.ImageUrl)"
+                             alt="@Model.FieldName"
+                             class="img-fluid rounded object-fit-cover w-100"
+                             style="height: 200px;" />
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4" />
+
+            <div class="d-flex justify-content-end gap-2">
+                <a class="btn btn-light border px-4" asp-area="Admin" asp-action="Index">Hủy</a>
+                <button type="submit" class="btn btn-success px-4">
+                    <i class="bi bi-check-lg me-1"></i> Lưu thay đổi
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        const imageUrlInput = document.getElementById('imageUrlInput');
+        const imagePreview = document.getElementById('imagePreview');
+
+        imageUrlInput.addEventListener('input', function () {
+            const url = this.value.trim();
+            imagePreview.src = url ? url : '~/uploads/no-image.png';
+        });
+    </script>
+}

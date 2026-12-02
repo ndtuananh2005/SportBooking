@@ -21,7 +21,7 @@
     var canCancel = Model.Status != BookingStatus.Cancelled
                     && Model.Status != BookingStatus.Completed
                     && (isAdmin || Model.StartAt > DateTime.Now);
-
+    
     var (statusLabel, statusClass, statusIcon) = Model.Status switch
     {
         BookingStatus.Pending => ("Chờ xác nhận", "bg-warning text-dark", "bi-hourglass-split"),
@@ -143,7 +143,6 @@
 </style>
 
 <div class="container py-4">
-    <!-- Thanh điều hướng -->
     <div class="d-flex justify-content-between align-items-center mb-3">
         <a asp-action="GetBookingHistoried" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
             <i class="bi bi-arrow-left me-1"></i> Danh sách đơn đặt sân
@@ -153,7 +152,6 @@
         </a>
     </div>
 
-    <!-- Thông báo kết quả -->
     @if (TempData["Success"] is string successMsg)
     {
         <div class="alert alert-success alert-dismissible fade show rounded-3 shadow-sm" role="alert">
@@ -169,7 +167,6 @@
         </div>
     }
 
-    <!-- Banner đơn đặt sân -->
     <div class="detail-header">
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
             <div>
@@ -190,7 +187,6 @@
     </div>
 
     <div class="row g-4">
-        <!-- Cột trái: Thông tin sân & lịch đặt -->
         <div class="col-lg-8">
             <div class="detail-card">
                 <div class="section-title">
@@ -198,7 +194,6 @@
                     <span>Thông tin lịch thuê sân</span>
                 </div>
 
-                <!-- Highlight ngày giờ -->
                 <div class="time-highlight">
                     <div>
                         <small class="text-muted d-block">Ngày đá</small>
@@ -222,7 +217,6 @@
                     </div>
                 </div>
 
-                <!-- Thông tin cụm sân & sân con -->
                 <div class="info-row">
                     <span class="info-label"><i class="bi bi-building me-1 text-success"></i>Cụm sân</span>
                     <span class="info-value">@Model.VenueName</span>
@@ -248,9 +242,7 @@
             </div>
         </div>
 
-        <!-- Cột phải: Thông tin khách, Tổng tiền & Hành động -->
         <div class="col-lg-4">
-            <!-- Tổng chi phí -->
             <div class="detail-card">
                 <div class="section-title">
                     <i class="bi bi-cash-stack"></i>
@@ -271,42 +263,60 @@
                     <span class="info-value">@Model.UserPhone</span>
                 </div>
             </div>
-
-            <!-- Thao tác quản lý -->
-            @if (canCancel || (isAdmin && Model.Status != BookingStatus.Cancelled))
+            
+            @if (canCancel || (!isAdmin && Model.Status != BookingStatus.Cancelled))
             {
                 <div class="detail-card">
                     <div class="section-title">
                         <i class="bi bi-sliders"></i>
                         <span>Thao tác</span>
                     </div>
-
-                    <div class="">
-                        <a asp-controller="Payments" asp-action="Checkout" asp-route-bookingId="@Model.Id" class="btn btn-primary" style="width:100%;">
-                           <i class="bi bi-wallet"></i>
-                           Đặt sân</a>
-                    </div><br />
-                    @if (isAdmin && Model.Status != BookingStatus.Cancelled)
+                    @if (!isAdmin)
                     {
-                        <form asp-action="UpdateStatus" method="post" class="mb-3">
-                            <input type="hidden" name="id" value="@Model.Id" />
-                            <label for="statusSelect" class="form-label small fw-semibold text-muted">
-                                Cập nhật trạng thái (Admin)
-                            </label>
-                            <div class="d-flex gap-2">
-                                <select id="statusSelect" name="status" class="form-select form-select-sm">
-                                    @foreach (BookingStatus st in Enum.GetValues(typeof(BookingStatus)))
-                                    {
-                                        <option value="@st" selected="@(st == Model.Status)">@st</option>
-                                    }
-                                </select>
-                                <button type="submit" class="btn btn-update-status btn-sm px-3 flex-shrink-0">
-                                    Lưu
-                                </button>
-                            </div>
+                        if (Model.Status == BookingStatus.Pending)
+                        {
+                            <a asp-controller="Payments"
+                               asp-action="Checkout"
+                               asp-route-bookingId="@Model.Id"
+                               class="btn btn-primary w-100 rounded-3 fw-semibold mb-2">
+                                <i class="bi bi-wallet me-1"></i> Đặt sân
+                            </a>
+                        }
+                        else
+                        {
+                            <button type="button" class="btn btn-primary w-100 rounded-3 fw-semibold mb-2" disabled>
+                                <i class="bi bi-wallet me-1"></i> Đặt sân
+                            </button>
+                        }
+                    }
+
+                    @if (isAdmin && Model.Status == BookingStatus.Pending)
+                    {
+                        <form asp-action="UpdateStatus"
+                              asp-route-id="@Model.Id"
+                              method="post"
+                              class="mb-2"
+                              onsubmit="return confirm('Xác nhận đơn đặt sân #@Model.Id?');">
+                            <input type="hidden" name="status" value="@BookingStatus.Confirmed" />
+                            <button type="submit" class="btn btn-primary w-100 rounded-3 fw-semibold">
+                                <i class="bi bi-check-circle-fill me-1"></i> Xác nhận đơn đặt sân
+                            </button>
                         </form>
                     }
-                    
+
+                    @if (isAdmin && Model.Status == BookingStatus.Confirmed)
+                    {
+                        <form asp-action="UpdateStatus"
+                              asp-route-id="@Model.Id"
+                              method="post"
+                              class="mb-2"
+                              onsubmit="return confirm('Đánh dấu hoàn thành đơn đặt sân #@Model.Id?');">
+                            <input type="hidden" name="status" value="@BookingStatus.Completed" />
+                            <button type="submit" class="btn btn-success w-100 rounded-3 fw-semibold">
+                                <i class="bi bi-trophy-fill me-1"></i> Hoàn thành đơn
+                            </button>
+                        </form>
+                    }
                     @if (canCancel)
                     {
                         <form asp-action="Cancel"

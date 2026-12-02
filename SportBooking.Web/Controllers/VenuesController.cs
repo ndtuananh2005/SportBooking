@@ -25,9 +25,9 @@ namespace SportBooking.Web.Controllers
                 Phone = v.Phone,
                 OpenTime = v.OpenTime,
                 CloseTime = v.CloseTime,
-                FieldCount = v.FieldCount,   // Chỉnh lại đúng tên property trong VenueDto
-                MinPrice = v.MinPrice,       // Chỉnh lại đúng tên property trong VenueDto
-                ImageUrl = v.ThumbnailUrl        // Chỉnh lại đúng tên property trong VenueDto
+                FieldCount = v.FieldCount,   
+                MinPrice = v.MinPrice,       
+                ImageUrl = v.ThumbnailUrl        
             }).ToList();
 
             return View(viewModel);

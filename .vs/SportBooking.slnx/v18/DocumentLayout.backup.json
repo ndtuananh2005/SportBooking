@@ -3,28 +3,256 @@
   "WorkspaceRootPath": "D:\\Ki_7\\Clean Architecture\\SportBooking\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\adminaccount\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\adminaccount\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\controllers\\adminaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\controllers\\adminaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\bookings\\getbookinghistoried.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\bookings\\getbookinghistoried.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\payments\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\payments\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\fields\\fieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\fields\\fieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\fields\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\fields\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\fieldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\fieldscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\venues\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\venues\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\fields\\ifieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\fields\\ifieldservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\fieldprices\\dtos\\fieldpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\fieldprices\\dtos\\fieldpricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\models\\fieldpricesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\models\\fieldpricesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\fields\\dtos\\fielddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\fields\\dtos\\fielddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\fieldsmanage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\fieldsmanage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\fieldsmanage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\fieldsmanage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\controllers\\bookingsmanagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\controllers\\bookingsmanagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\controllers\\venuesmanagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\controllers\\venuesmanagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\models\\adminaccountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\models\\adminaccountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\models\\adminfieldsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\models\\adminfieldsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\models\\adminvenuesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\models\\adminvenuesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\models\\createfieldviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\models\\createfieldviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\models\\detailsaccountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\models\\detailsaccountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\venuesmanage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\venuesmanage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\venues\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\venues\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\venues\\dtos\\venuedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\venues\\dtos\\venuedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\fields\\dtos\\createfielddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\fields\\dtos\\createfielddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\field.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\paymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\paymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\ipaymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\ipaymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\adminaccount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\adminaccount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\common\\interfaces\\iimagestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\common\\interfaces\\iimagestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\auth\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\auth\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\models\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\models\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\sportbooking.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\sportbooking.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\auth\\dtos\\inforuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\auth\\dtos\\inforuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\dtos\\paymentaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\dtos\\paymentaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\dtos\\paymentaccountdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\dtos\\paymentaccountdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\dtos\\createpaymentaccdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\dtos\\createpaymentaccdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\dtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\dtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\venuepaymentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\venuepaymentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -35,88 +263,16 @@
       "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\models\\createbookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\venuepaymentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\venuepaymentaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\models\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\dtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\dtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\payments\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\payments\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\bookings\\getbookinghistoried.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|solutionrelative:sportbooking.web\\views\\bookings\\getbookinghistoried.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\paymentaccounts\\ipaymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\paymentaccounts\\ipaymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52CD605E-4F88-8D18-2BCA-C1493A9BC8C6}|SportBooking.Domain\\SportBooking.Domain.csproj|solutionrelative:sportbooking.domain\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\venues\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\venues\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\sportbooking.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\sportbooking.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\common\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\common\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.application\\bookings\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8762044A-F02A-74E2-C22C-91B28574F294}|SportBooking.Application\\SportBooking.Application.csproj|solutionrelative:sportbooking.application\\bookings\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A30424B3-4EFE-DF9B-132C-72A609DDD4F5}|SportBooking.Web\\SportBooking.Web.csproj|d:\\ki_7\\clean architecture\\sportbooking\\sportbooking.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -130,7 +286,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -153,68 +309,20 @@
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UserRole.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Enums\\UserRole.cs",
-              "RelativeDocumentMoniker": "SportBooking.Domain\\Enums\\UserRole.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Enums\\UserRole.cs",
-              "RelativeToolTip": "SportBooking.Domain\\Enums\\UserRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T08:58:28.55Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Program.cs",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Program.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Program.cs",
-              "RelativeToolTip": "SportBooking.Web\\Program.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFAAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T08:39:20.995Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAADsBAAAAAAAAAAAAAE0BAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-20T03:32:17.071Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Checkout.cshtml",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
-              "RelativeToolTip": "SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAACIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-20T16:58:59.287Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\Details.cshtml",
               "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Bookings\\Details.cshtml",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\Details.cshtml",
               "RelativeToolTip": "SportBooking.Web\\Views\\Bookings\\Details.cshtml",
-              "ViewState": "AgIAAA0BAAAAAAAAAAAkwBwBAACVAAAAAAAAAA==",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAkwB8BAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-21T06:43:03.461Z",
+              "WhenOpened": "2026-12-02T13:04:35.276Z",
               "EditorCaption": ""
             },
             {
@@ -225,131 +333,469 @@
               "RelativeDocumentMoniker": "SportBooking.Web\\Controllers\\PaymentsController.cs",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\PaymentsController.cs",
               "RelativeToolTip": "SportBooking.Web\\Controllers\\PaymentsController.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAYwF0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwFAAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T16:52:16.111Z",
+              "WhenOpened": "2026-12-02T13:02:32.058Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Details.cshtml",
               "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Payments\\Details.cshtml",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Details.cshtml",
               "RelativeToolTip": "SportBooking.Web\\Views\\Payments\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAABcAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-21T08:00:21.716Z",
+              "WhenOpened": "2026-12-02T13:01:27.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Controllers\\BookingsController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAkwMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T13:23:26.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Detail.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Detail.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Detail.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Detail.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAUwNQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:54:43.468Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "PaymentViewModel.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\PaymentViewModel.cs",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\PaymentViewModel.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\PaymentViewModel.cs",
-              "RelativeToolTip": "SportBooking.Web\\Models\\PaymentViewModel.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAADwvwoAAAAAAAAAAAAAAA==",
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Payments\\Checkout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-20T16:58:59.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJcBAAAAAAAAAAAAAKkBAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-20T03:32:17.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminAccountController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\AdminAccountController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Controllers\\AdminAccountController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\AdminAccountController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Controllers\\AdminAccountController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowGAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T16:49:52.182Z",
+              "WhenOpened": "2026-11-21T15:53:07.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:36:04.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Venues\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Venues\\Index.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Venues\\Index.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Venues\\Index.cshtml",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T10:49:57.597Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "BookingService.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\BookingService.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Bookings\\BookingService.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\BookingService.cs",
-              "RelativeToolTip": "SportBooking.Application\\Bookings\\BookingService.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAAAAAH8AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T00:33:46.489Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Fields\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Fields\\Index.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Fields\\Index.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Fields\\Index.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T11:18:41.565Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "IBookingService.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\IBookingService.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Bookings\\IBookingService.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\IBookingService.cs",
-              "RelativeToolTip": "SportBooking.Application\\Bookings\\IBookingService.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAADgvwwAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "GetBookingHistoried.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:21:19.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FieldService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\FieldService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Fields\\FieldService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\FieldService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Fields\\FieldService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAlwCgAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T12:54:52.061Z",
+              "WhenOpened": "2026-11-22T15:49:42.892Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "CreatePaymentDto.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
-              "RelativeToolTip": "SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Title": "IFieldService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\IFieldService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Fields\\IFieldService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\IFieldService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Fields\\IFieldService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T06:00:49.748Z",
+              "WhenOpened": "2026-11-22T15:49:37.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FieldsController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\FieldsController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Controllers\\FieldsController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\FieldsController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Controllers\\FieldsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA+wA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:44:38.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FieldPriceDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\FieldPrices\\Dtos\\FieldPriceDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\FieldPrices\\Dtos\\FieldPriceDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\FieldPrices\\Dtos\\FieldPriceDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\FieldPrices\\Dtos\\FieldPriceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:45:02.482Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
+              "Title": "FieldPricesViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\FieldPricesViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\FieldPricesViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\FieldPricesViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Models\\FieldPricesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:35:52.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "VenuesController.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\VenuesController.cs",
               "RelativeDocumentMoniker": "SportBooking.Web\\Controllers\\VenuesController.cs",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\VenuesController.cs",
               "RelativeToolTip": "SportBooking.Web\\Controllers\\VenuesController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBgAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCMAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T16:24:23.899Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CreateBookingViewModel.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\CreateBookingViewModel.cs",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\CreateBookingViewModel.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\CreateBookingViewModel.cs",
-              "RelativeToolTip": "SportBooking.Web\\Models\\CreateBookingViewModel.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAACMAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "FieldDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\Dtos\\FieldDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Fields\\Dtos\\FieldDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\Dtos\\FieldDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Fields\\Dtos\\FieldDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T00:40:44.257Z",
+              "WhenOpened": "2026-11-22T15:49:32.471Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "PaymentDto.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
-              "RelativeToolTip": "SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T14:52:35.362Z",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Index.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Index.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Index.cshtml",
+              "ViewState": "AgIAAFYBAAAAAAAAAAAAAGMBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T18:14:23.669Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
+              "Title": "BookingsManageController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\BookingsManageController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Controllers\\BookingsManageController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\BookingsManageController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Controllers\\BookingsManageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:40:02.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Edit.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Edit.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\FieldsManage\\Edit.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T11:03:13.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminAccountViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminAccountViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Models\\AdminAccountViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminAccountViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Models\\AdminAccountViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:53:47.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VenuesManageController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\VenuesManageController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Controllers\\VenuesManageController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Controllers\\VenuesManageController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Controllers\\VenuesManageController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:15:24.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminFieldsViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminFieldsViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Models\\AdminFieldsViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminFieldsViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Models\\AdminFieldsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:38:24.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminVenuesViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminVenuesViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Models\\AdminVenuesViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\AdminVenuesViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Models\\AdminVenuesViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:15:54.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateFieldViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\CreateFieldViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Models\\CreateFieldViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\CreateFieldViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Models\\CreateFieldViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:39:06.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DetailsAccountViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\DetailsAccountViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Models\\DetailsAccountViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Models\\DetailsAccountViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Models\\DetailsAccountViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T09:52:43.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VenueService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\VenueService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Venues\\VenueService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\VenueService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Venues\\VenueService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T16:36:19.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Venue.cs",
+              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Venue.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Venue.cs",
+              "RelativeToolTip": "SportBooking.Domain\\Entities\\Venue.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T14:48:06.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\VenuesManage\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\VenuesManage\\Index.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\VenuesManage\\Index.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\VenuesManage\\Index.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAJ4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T10:21:08.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VenueDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\Dtos\\VenueDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Venues\\Dtos\\VenueDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\Dtos\\VenueDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Venues\\Dtos\\VenueDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:26:09.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateFieldDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\Dtos\\CreateFieldDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Fields\\Dtos\\CreateFieldDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Fields\\Dtos\\CreateFieldDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Fields\\Dtos\\CreateFieldDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:01:21.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SportBooking.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T12:29:13.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Field.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Field.cs",
+              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Field.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Field.cs",
+              "RelativeToolTip": "SportBooking.Domain\\Entities\\Field.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:49:00.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Booking.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Booking.cs",
+              "RelativeToolTip": "SportBooking.Domain\\Entities\\Booking.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:48:33.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "PaymentService.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\PaymentService.cs",
               "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\PaymentService.cs",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\PaymentService.cs",
               "RelativeToolTip": "SportBooking.Application\\Payments\\PaymentService.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAqwDYAAABWAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwDYAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T14:51:47.945Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 37,
               "Title": "IPaymentService.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\IPaymentService.cs",
               "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\IPaymentService.cs",
@@ -362,33 +808,313 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "GetBookingHistoried.cshtml",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
-              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
-              "RelativeToolTip": "SportBooking.Web\\Views\\Bookings\\GetBookingHistoried.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-20T13:09:34.453Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Venue.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Venue.cs",
-              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Venue.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Venue.cs",
-              "RelativeToolTip": "SportBooking.Domain\\Entities\\Venue.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 38,
+              "Title": "PaymentAccountService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\PaymentAccountService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\PaymentAccountService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\PaymentAccountService.cs",
+              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\PaymentAccountService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBgAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T14:48:06.204Z",
+              "WhenOpened": "2026-11-21T14:19:58.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 39,
+              "Title": "IPaymentAccountService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
+              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T16:29:59.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\IBookingService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Bookings\\IBookingService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\IBookingService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Bookings\\IBookingService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADgvwwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:54:52.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\BookingService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Bookings\\BookingService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\BookingService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Bookings\\BookingService.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAowOMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T00:33:46.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Auth\\IAuthService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:45:41.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Auth\\AuthService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\AuthService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowIQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T13:42:17.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Index.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Index.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\AdminAccount\\Index.cshtml",
+              "ViewState": "AgIAABsBAAAAAAAAAAAAACgBAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T16:03:04.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IImageStorageService.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Common\\Interfaces\\IImageStorageService.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Common\\Interfaces\\IImageStorageService.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Common\\Interfaces\\IImageStorageService.cs",
+              "RelativeToolTip": "SportBooking.Application\\Common\\Interfaces\\IImageStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:10:18.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T13:15:02.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Auth\\Dtos\\UserDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Auth\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:59:43.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\ProfileViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\ProfileViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Models\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T13:18:36.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Users.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Users.cs",
+              "RelativeToolTip": "SportBooking.Domain\\Entities\\Users.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T04:10:10.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\ChangePasswordViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Models\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T12:31:37.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Program.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Program.cs",
+              "RelativeToolTip": "SportBooking.Web\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T08:39:20.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SportBooking.Web.csproj",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\SportBooking.Web.csproj",
+              "RelativeDocumentMoniker": "SportBooking.Web\\SportBooking.Web.csproj",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\SportBooking.Web.csproj",
+              "RelativeToolTip": "SportBooking.Web\\SportBooking.Web.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T15:28:23.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "SportBooking.Web\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T12:56:39.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "InforUserDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\Dtos\\InforUserDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Auth\\Dtos\\InforUserDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\Dtos\\InforUserDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Auth\\Dtos\\InforUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:12:07.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PaymentAccountDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:20:13.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PaymentAccountDetailDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDetailDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDetailDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDetailDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\Dtos\\PaymentAccountDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:37:54.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CreatePaymentAccDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\CreatePaymentAccDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\Dtos\\CreatePaymentAccDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\Dtos\\CreatePaymentAccDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\Dtos\\CreatePaymentAccDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:25:12.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CreatePaymentDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Payments\\Dtos\\CreatePaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:00:49.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "SportBooking.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "SportBooking.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T08:58:28.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PaymentViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\PaymentViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\PaymentViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\PaymentViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Models\\PaymentViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvwoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T16:49:52.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CreateBookingViewModel.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\CreateBookingViewModel.cs",
+              "RelativeDocumentMoniker": "SportBooking.Web\\Models\\CreateBookingViewModel.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Models\\CreateBookingViewModel.cs",
+              "RelativeToolTip": "SportBooking.Web\\Models\\CreateBookingViewModel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T00:40:44.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
+              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
+              "RelativeToolTip": "SportBooking.Application\\Payments\\Dtos\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T14:52:35.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
               "Title": "Payment.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Payment.cs",
               "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Payment.cs",
@@ -396,88 +1122,23 @@
               "RelativeToolTip": "SportBooking.Domain\\Entities\\Payment.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T14:48:03.997Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T14:48:03.997Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 60,
               "Title": "VenuePaymentAccount.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\VenuePaymentAccount.cs",
               "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\VenuePaymentAccount.cs",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\VenuePaymentAccount.cs",
               "RelativeToolTip": "SportBooking.Domain\\Entities\\VenuePaymentAccount.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBQAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T16:03:58.104Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T16:03:58.104Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IPaymentAccountService.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
-              "RelativeToolTip": "SportBooking.Application\\PaymentAccounts\\IPaymentAccountService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T16:29:59.013Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Users.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Users.cs",
-              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Users.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Users.cs",
-              "RelativeToolTip": "SportBooking.Domain\\Entities\\Users.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T04:10:10.787Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Booking.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Booking.cs",
-              "RelativeDocumentMoniker": "SportBooking.Domain\\Entities\\Booking.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Domain\\Entities\\Booking.cs",
-              "RelativeToolTip": "SportBooking.Domain\\Entities\\Booking.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAoAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T12:48:33.447Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "VenueService.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\VenueService.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Venues\\VenueService.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Venues\\VenueService.cs",
-              "RelativeToolTip": "SportBooking.Application\\Venues\\VenueService.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T16:36:19.435Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "SportBooking.Application.csproj",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\SportBooking.Application.csproj",
-              "RelativeDocumentMoniker": "SportBooking.Application\\SportBooking.Application.csproj",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\SportBooking.Application.csproj",
-              "RelativeToolTip": "SportBooking.Application\\SportBooking.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-20T16:29:17.554Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 67,
               "Title": "IApplicationDbContext.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Common\\Interfaces\\IApplicationDbContext.cs",
               "RelativeDocumentMoniker": "SportBooking.Application\\Common\\Interfaces\\IApplicationDbContext.cs",
@@ -489,7 +1150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 63,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Bookings\\Create.cshtml",
               "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Bookings\\Create.cshtml",
@@ -497,12 +1158,11 @@
               "RelativeToolTip": "SportBooking.Web\\Views\\Bookings\\Create.cshtml",
               "ViewState": "AgIAACEAAAAAAAAAAAAAANIAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-20T00:35:03.376Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T00:35:03.376Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 68,
               "Title": "Register.cshtml",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Web\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "SportBooking.Web\\Views\\Account\\Register.cshtml",
@@ -514,25 +1174,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\AuthService.cs",
-              "RelativeDocumentMoniker": "SportBooking.Application\\Auth\\AuthService.cs",
-              "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Auth\\AuthService.cs",
-              "RelativeToolTip": "SportBooking.Application\\Auth\\AuthService.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAA8wGUAAABYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T03:44:22.235Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 59,
               "Title": "BookingDto.cs",
               "DocumentMoniker": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\Dtos\\BookingDto.cs",
               "RelativeDocumentMoniker": "SportBooking.Application\\Bookings\\Dtos\\BookingDto.cs",
               "ToolTip": "D:\\Ki_7\\Clean Architecture\\SportBooking\\SportBooking.Application\\Bookings\\Dtos\\BookingDto.cs",
               "RelativeToolTip": "SportBooking.Application\\Bookings\\Dtos\\BookingDto.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T00:33:36.547Z"
             }

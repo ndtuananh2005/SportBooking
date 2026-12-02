@@ -21,7 +21,6 @@ namespace SportBooking.Application.Bookings
 
         public async Task<BookingDto> CreateAsync(int userId, CreateBookingDto dto, CancellationToken ct = default)
         {
-            // 1. Validate thời gian cơ bản
             if (dto.StartAt >= dto.EndAt)
                 throw new BusinessException("Thời gian kết thúc phải lớn hơn thời gian bắt đầu");
 
@@ -35,7 +34,6 @@ namespace SportBooking.Application.Bookings
             if (duration.TotalMinutes < 30)
                 throw new BusinessException("Thời lượng đặt sân tối thiểu là 30 phút");
 
-            // 2. Lấy thông tin sân, cụm sân và bảng giá
             var field = await _ctx.Fields
                 .AsNoTracking()
                 .Include(f => f.Venue)
@@ -45,7 +43,6 @@ namespace SportBooking.Application.Bookings
             if (field is null || !field.IsActive || !field.Venue.IsActive)
                 throw new BusinessException("Sân không tồn tại hoặc hiện đang tạm ngưng hoạt động");
 
-            // 3. Kiểm tra khung giờ có nằm trong giờ hoạt động của cụm sân không
             var startTime = TimeOnly.FromDateTime(dto.StartAt);
             var endTime = TimeOnly.FromDateTime(dto.EndAt);
 
@@ -53,7 +50,6 @@ namespace SportBooking.Application.Bookings
                 throw new BusinessException(
                     $"Khung giờ đặt phải nằm trong giờ mở cửa của sân ({field.Venue.OpenTime:HH\\:mm} - {field.Venue.CloseTime:HH\\:mm})");
 
-            // 4. Kiểm tra trùng lịch (chỉ tính các đơn chưa bị hủy)
             var isOverlapped = await _ctx.Bookings
                 .AsNoTracking()
                 .AnyAsync(b =>
@@ -65,7 +61,6 @@ namespace SportBooking.Application.Bookings
             if (isOverlapped)
                 throw new ConflictException("Khung giờ này đã có người đặt, vui lòng chọn khung giờ khác");
 
-            // 5. Tính tổng tiền tự động dựa trên bảng giá theo khung giờ (FieldPrices)
             var totalPrice = CalculateTotalPrice(field.Prices, startTime, endTime);
 
             var note = string.IsNullOrWhiteSpace(dto.Note) ? null : dto.Note.Trim();
@@ -93,7 +88,6 @@ namespace SportBooking.Application.Bookings
                 throw new ConflictException("Không thể tạo đơn đặt sân do xung đột dữ liệu, vui lòng thử lại");
             }
 
-            // Truy vấn lại DTO đầy đủ thông tin để trả về
             var created = await GetByIdAsync(booking.Id, userId, isAdmin: true, ct);
             return created!;
         }
@@ -210,10 +204,6 @@ namespace SportBooking.Application.Bookings
             await _ctx.SaveChangesAsync(ct);
         }
 
-        /// <summary>
-        /// Tính tiền linh hoạt kể cả khi khung giờ đặt vắt ngang qua nhiều mức giá khác nhau
-        /// (Ví dụ: đặt 16:00 - 18:00, trong đó 16:00-17:00 giá 200k/h, 17:00-18:00 giá 300k/h => tổng 500k)
-        /// </summary>
         private static decimal CalculateTotalPrice(
             IEnumerable<FieldPrice> priceRules,
             TimeOnly startTime,
@@ -235,11 +225,6 @@ namespace SportBooking.Application.Bookings
                     totalPrice += ((decimal)minutes / 60m) * rule.Price;
                 }
             }
-
-            // Đảm bảo toàn bộ thời gian khách đặt đều đã được cấu hình đơn giá
-            //if (Math.Abs(coveredMinutes - requestedMinutes) > 0.1)
-            //    throw new BusinessException("Một phần khung giờ bạn chọn chưa được cấu hình đơn giá thuê sân");
-
             return Math.Round(totalPrice, 0);
         }
     }

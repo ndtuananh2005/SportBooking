@@ -321,21 +321,79 @@ a {
                         <li class="nav-item">
                             <a class="nav-link @Active("Venues")" asp-controller="Venues" asp-action="Index">Sân bóng</a>
                         </li>
-                        @if (userId != null)
-                        {
-                          <li class="nav-item">
-                             <a class="nav-link @Active("Bookings")" asp-controller="Bookings" asp-action="GetBookingHistoried" asp-route-id="@userId">Đơn đặt sân</a>
-                          </li>
-                         }
                          @if (Role == "Admin")
                             {
                                 <li class="nav-item">
-                                    <a class="nav-link @Active("")" asp-controller="" asp-action="">
+                                <a class="nav-link @Active("AdminAccounts")" asp-controller="AdminAccount" asp-action="Index" asp-area="Admin">
                                         <i class="bi bi-gear"></i> Trang quản lý</a>
                                 </li>
                             }
-                    </ul>
+                        <li>
+                            <style>
+                                                            /* ===== Ô tìm kiếm (form.search-box) ===== */
+                                                            .search-box {
+                                                                position: relative;
+                                                                display: flex;
+                                                                align-items: center;
+                                                                width: 100%;
+                                                                max-width: 520px;
+                                                            }
 
+                                                                .search-box .form-control {
+                                                                    height: 44px;
+                                                                    padding: 0 52px 0 20px; /* chừa chỗ bên phải cho nút */
+                                                                    border: 1.5px solid #e2e8f0;
+                                                                    border-radius: 999px;
+                                                                    background: #f8fafc;
+                                                                    font-size: 0.95rem;
+                                                                    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+                                                                }
+
+                                                                    .search-box .form-control::placeholder {
+                                                                        color: #94a3b8;
+                                                                    }
+
+                                                                    .search-box .form-control:focus {
+                                                                        background: #fff;
+                                                                        border-color: var(--sb-primary, #198754);
+                                                                        box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.15);
+                                                                    }
+
+                                                                .search-box button {
+                                                                    position: absolute;
+                                                                    right: 5px;
+                                                                    top: 50%;
+                                                                    transform: translateY(-50%);
+                                                                    width: 34px;
+                                                                    height: 34px;
+                                                                    border: none;
+                                                                    border-radius: 50%;
+                                                                    background: linear-gradient(135deg, #198754 0%, #20c997 100%);
+                                                                    color: #fff;
+                                                                    display: grid;
+                                                                    place-items: center;
+                                                                    cursor: pointer;
+                                                                    transition: filter 0.2s, transform 0.15s;
+                                                                }
+
+                                                                    .search-box button:hover {
+                                                                        filter: brightness(0.92);
+                                                                    }
+
+                                                                    .search-box button:active {
+                                                                        transform: translateY(-50%) scale(0.94);
+                                                                    }
+
+                                                            
+                            </style>
+                            <form class="search-box flex-grow-1 order-3 order-md-2"
+                                  asp-controller="" asp-action="" method="get">
+                                <input type="text" name="keyword" class="form-control"
+                                       placeholder="Tìm sân ..." />
+                                <button type="submit" aria-label="Tìm kiếm"><i class="bi bi-search"></i></button>
+                            </form>
+                        </li>
+                    </ul>
                     @if (userId == null)
                     {
                         <div class="d-flex gap-2">
@@ -360,12 +418,12 @@ a {
                                     </a>
                                 </li>
                                 <li>
-                                    <a class="dropdown-item" asp-controller="Account" asp-action="ChangesPassword" asp-route-id="@userId">
+                                    <a class="dropdown-item" asp-controller="Account" asp-action="ChangePassword" asp-route-id="@userId">
                                         <i class="bi bi-key me-2"></i>Thay đổi mật khẩu
                                     </a>
                                 </li>
                                 <li>
-                                    <a class="dropdown-item" asp-controller="Bookings" asp-action="GetBookingHistoried" asp-route-id="@userId">
+                                    <a class="dropdown-item" asp-controller="Payments" asp-action="Details" asp-route-id="@userId">
                                         <i class="bi bi-list-check me-2"></i>Thông tin đặt sân
                                     </a>
                                 </li>

@@ -16,7 +16,7 @@
 
 <div class="container my-4" style="max-width: 700px;">
     <h2 class="mb-4">Chi tiết thanh toán</h2>
-
+    
     <div class="card">
         <div class="card-header d-flex justify-content-between align-items-center">
             <span class="fw-semibold">Thanh toán #@Model.Id</span>
@@ -68,6 +68,6 @@
         {
             <a asp-action="Checkout" asp-route-bookingId="@Model.BookingId" class="btn btn-outline-primary">Đổi phương thức</a>
         }
-        <a asp-controller="Bookings" asp-action="MyBookings" class="btn btn-secondary">Đơn đặt sân của tôi</a>
+        <a asp-controller="Bookings" asp-action="GetBookingHistoried" class="btn btn-secondary">Đơn đặt sân của tôi</a>
     </div>
 </div>

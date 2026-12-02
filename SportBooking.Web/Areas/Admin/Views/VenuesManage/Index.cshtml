@@ -1,0 +1,214 @@
+﻿@model IEnumerable<SportBooking.Web.Areas.Admin.Models.AdminVenuesViewModel>
+
+@{
+    ViewData["Title"] = "Quản lý sân lớn";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<style>
+    .card.shadow-sm {
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    #searchInput,
+    .input-group-text {
+        height: 44px;
+        border-color: #e2e8f0;
+        font-size: 0.92rem;
+    }
+
+    .input-group:focus-within .input-group-text,
+    .input-group:focus-within #searchInput {
+        border-color: var(--pitch-green);
+        box-shadow: none;
+    }
+
+    .input-group:focus-within {
+        border-radius: 0.375rem;
+        box-shadow: 0 0 0 0.2rem rgba(22, 163, 74, 0.15);
+    }
+
+    .btn-success {
+        background-color: var(--pitch-green);
+        border-color: var(--pitch-green);
+        border-radius: 10px;
+        padding: 9px 18px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+    }
+
+    .btn-success:hover {
+        background-color: var(--pitch-green-hover);
+        border-color: var(--pitch-green-hover);
+        transform: translateY(-1px);
+    }
+
+    #venueTable {
+        font-size: 0.92rem;
+    }
+
+    #venueTable thead th {
+        background-color: #f8fafc;
+        color: #475569;
+        font-weight: 600;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 14px 16px;
+        border-bottom: 1px solid #e2e8f0;
+        white-space: nowrap;
+    }
+
+    #venueTable tbody td {
+        padding: 14px 16px;
+        border-bottom: 1px solid #f1f5f9;
+        color: #334155;
+    }
+
+    #venueTable tbody tr {
+        transition: background-color 0.15s ease;
+    }
+
+    #venueTable tbody tr:hover {
+        background-color: #f0fdf4;
+    }
+
+    #venueTable tbody img {
+        width: 60px !important;
+        height: 44px !important;
+        border-radius: 8px !important;
+        object-fit: cover;
+        transition: transform 0.2s ease;
+    }
+
+    #venueTable tbody tr:hover img {
+        transform: scale(1.06);
+    }
+
+    #venueTable .btn-group .btn {
+        border-radius: 8px !important;
+        margin-left: 4px;
+        padding: 6px 10px;
+        transition: all 0.15s ease;
+    }
+</style>
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h4 class="fw-bold mb-1">Danh sách sân lớn</h4>
+        <small class="text-muted">Tổng cộng: @Model.Count() sân</small>
+    </div>
+    <a class="btn btn-success" asp-area="Admin" asp-controller="VenuesManage" asp-action="Create">
+        <i class="bi bi-plus-lg me-1"></i> Thêm sân mới
+    </a>
+</div>
+
+<div class="card border-0 shadow-sm">
+    <div class="card-body">
+        <div class="row g-2 mb-3">
+            <div class="col-md-5">
+                <div class="input-group">
+                    <span class="input-group-text bg-white"><i class="bi bi-search text-muted"></i></span>
+                    <input type="text" id="searchInput" class="form-control border-start-0" placeholder="Tìm theo tên sân, địa chỉ, SĐT..." />
+                </div>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0" id="venueTable">
+                <thead class="table-light">
+                    <tr>
+                        <th>Sân bóng</th>
+                        <th>Địa chỉ</th>
+                        <th>Số điện thoại</th>
+                        <th>Giờ mở cửa</th>
+                        <th class="text-center">Số sân con</th>
+                        <th>Giá từ</th>
+                        <th class="text-end">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (!Model.Any())
+                    {
+                        <tr>
+                            <td colspan="7" class="text-center text-muted py-4">
+                                Chưa có sân bóng nào trong hệ thống.
+                            </td>
+                        </tr>
+                    }
+                    else
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        @{
+                                            string imgUrl = string.IsNullOrEmpty(item.ThumbnailUrl) ? "#" : @$"~/uploads/{item.ThumbnailUrl}";
+                                            <img src="@Url.Content(imgUrl)"
+                                             alt="@item.Name"
+                                             class="rounded object-fit-cover border"
+                                             style="width: 56px; height: 42px;" />
+                                        }
+                                        
+                                        <span class="fw-semibold">@item.Name</span>
+                                    </div>
+                                </td>
+                                <td>@item.Address</td>
+                                <td>@item.Phone</td>
+                                <td>
+                                    <span class="badge bg-light text-dark border">
+                                        @item.OpenTime - @item.CloseTime
+                                    </span>
+                                </td>
+                                <td class="text-center">
+                                    <span class="badge bg-success-subtle text-success rounded-pill px-3">
+                                        @item.FieldCount sân
+                                    </span>
+                                </td>
+                                <td class="fw-semibold text-success">
+                                    @item.MinPrice
+                                </td>
+                                <td class="text-end">
+                                    <div class="btn-group btn-group-sm">
+                                        <a class="btn btn-outline-primary"
+                                           asp-area="Admin"
+                                           asp-controller="VenuesManage"
+                                           asp-action="Edit"
+                                           asp-route-id="@item.Id"
+                                           title="Chỉnh sửa">
+                                            <i class="bi bi-pencil-square"></i>
+                                        </a>
+                                        <a class="btn btn-outline-danger"
+                                           asp-area="Admin"
+                                           asp-controller="VenuesManage"
+                                           asp-action="Delete"
+                                           asp-route-id="@item.Id"
+                                           onclick="return confirm('Bạn có chắc chắn muốn xóa sân @item.Name?')"
+                                           title="Xóa">
+                                            <i class="bi bi-trash3"></i>
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const rows = document.querySelectorAll('#venueTable tbody tr');
+
+        searchInput.addEventListener('input', function () {
+            const keyword = this.value.toLowerCase().trim();
+            rows.forEach(row => {
+                if (row.cells.length < 2) return; 
+                row.style.display = row.innerText.toLowerCase().includes(keyword) ? '' : 'none';
+            });
+        });
+    </script>
+}

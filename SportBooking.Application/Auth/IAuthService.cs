@@ -15,5 +15,10 @@ namespace SportBooking.Application.Auth
         CancellationToken ct = default);
 
         Task<UserDto?> Profile(int userId, CancellationToken ct = default);
+
+        Task<IReadOnlyList<UserDto>> GetAllUserAsync( CancellationToken ct = default);
+
+        Task DeleteAccAsync(int userId, CancellationToken ct = default);
+
     }
 }
