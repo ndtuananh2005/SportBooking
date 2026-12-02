@@ -227,5 +227,43 @@ namespace SportBooking.Application.Bookings
             }
             return Math.Round(totalPrice, 0);
         }
+
+        public async Task<IReadOnlyList<BookingDto>> GetAllBookingsAsync(string? keyword, CancellationToken ct = default)
+        {
+            var query = _ctx.Bookings
+                .AsNoTracking()
+                .Include(b => b.User)
+                .Include(b => b.Field)
+                    .ThenInclude(f => f.Venue)
+                .AsQueryable();
+            if (!string.IsNullOrWhiteSpace(keyword))
+            {
+                query = query.Where(b =>
+                    b.User.FullName.Contains(keyword) ||
+                    b.User.Phone.Contains(keyword) ||
+                    b.Field.Name.Contains(keyword) ||
+                    b.Field.Venue.Name.Contains(keyword) ||
+                    b.Id.ToString().Contains(keyword)
+                    );
+            }
+            return await query
+                .OrderByDescending(b => b.StartAt)
+                .Select(b => new BookingDto(
+                    b.Id,
+                    b.UserId,
+                    b.User.FullName,
+                    b.User.Phone,
+                    b.FieldId,
+                    b.Field.Name,
+                    b.Field.Venue.Name,
+                    b.Field.Venue.Address,
+                    b.StartAt,
+                    b.EndAt,
+                    b.TotalPrice,
+                    b.Status,
+                    b.Note,
+                    b.CreatedAt))
+                .ToListAsync(ct);
+        }
     }
 }

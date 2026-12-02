@@ -14,5 +14,7 @@ namespace SportBooking.Application.Bookings
         Task<IReadOnlyList<BookedSlotDto>> GetBookedSlotsAsync(int fieldId, DateOnly date, CancellationToken ct = default);
         Task CancelAsync(int id, int userId, bool isAdmin = false, CancellationToken ct = default);
         Task UpdateStatusAsync(int id, BookingStatus newStatus, CancellationToken ct = default);
+
+        Task<IReadOnlyList<BookingDto>> GetAllBookingsAsync(string? keyword,CancellationToken ct = default);
     }
 }

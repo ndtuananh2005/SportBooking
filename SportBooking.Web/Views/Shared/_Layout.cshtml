@@ -27,7 +27,6 @@
 </head>
 <body>
     <style>
-        /* ===== Design tokens (khớp tông xanh của trang chi tiết đơn đặt sân) ===== */
 :root {
     --sb-primary: #198754;
     --sb-primary-dark: #157347;
@@ -64,7 +63,6 @@ a {
     color: var(--sb-primary);
 }
 
-/* ===== Navbar ===== */
 .sb-navbar {
     background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(8px);
@@ -149,7 +147,6 @@ a {
     color: #fff;
 }
 
-/* ===== Cards & badges ===== */
 .sb-card {
     background: #fff;
     border: none;
@@ -173,7 +170,6 @@ a {
     letter-spacing: -0.01em;
 }
 
-/* ===== Hero ===== */
 .hero {
     background: var(--sb-gradient);
     color: #fff;
@@ -222,7 +218,6 @@ a {
 
 .hero-search input:focus { box-shadow: none; }
 
-/* ===== Features & steps ===== */
 .feature-icon {
     width: 56px;
     height: 56px;
@@ -246,7 +241,6 @@ a {
     flex-shrink: 0;
 }
 
-/* ===== Venue cards ===== */
 .venue-card {
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -324,13 +318,13 @@ a {
                          @if (Role == "Admin")
                             {
                                 <li class="nav-item">
-                                <a class="nav-link @Active("AdminAccounts")" asp-controller="AdminAccount" asp-action="Index" asp-area="Admin">
+                                <a class="nav-link @Active("AdminHome")" asp-controller="AdminHome" asp-action="Dashboard" asp-area="Admin">
                                         <i class="bi bi-gear"></i> Trang quản lý</a>
                                 </li>
                             }
                         <li>
                             <style>
-                                                            /* ===== Ô tìm kiếm (form.search-box) ===== */
+                                                            
                                                             .search-box {
                                                                 position: relative;
                                                                 display: flex;
@@ -341,7 +335,7 @@ a {
 
                                                                 .search-box .form-control {
                                                                     height: 44px;
-                                                                    padding: 0 52px 0 20px; /* chừa chỗ bên phải cho nút */
+                                                                    padding: 0 52px 0 20px; 
                                                                     border: 1.5px solid #e2e8f0;
                                                                     border-radius: 999px;
                                                                     background: #f8fafc;

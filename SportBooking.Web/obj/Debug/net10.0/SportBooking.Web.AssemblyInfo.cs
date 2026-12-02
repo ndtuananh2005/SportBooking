@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SportBooking.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98f186a3210512229aa3a8cd835e354230bd30a0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae5ea04c04ca316b3c8adcad19e890be658490e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("SportBooking.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SportBooking.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

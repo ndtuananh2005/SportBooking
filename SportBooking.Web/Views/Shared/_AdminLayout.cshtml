@@ -104,7 +104,7 @@
                 <span class="brand-icon d-inline-flex align-items-center justify-content-center">
                     <i class="bi bi-dribbble"></i>
                 </span>
-                <a class="text-decoration-none fw-bold fs-5 text-white" asp-area="" asp-page="/Index">
+                <a class="text-decoration-none fw-bold fs-5 text-white" href="https://localhost:7031/">
                     Sport<span class="text-pitch">Booking</span>
                 </a>
             </div>
@@ -113,7 +113,7 @@
                 <div class="sidebar-heading text-uppercase px-3 mb-2">Quản trị hệ thống</div>
                 <ul class="nav flex-column gap-1">
                     <li class="nav-item">
-                        <a class="nav-link sidebar-link" asp-area="Admin" asp-controller="Home" asp-action="Index">
+                        <a class="nav-link sidebar-link" asp-area="Admin" asp-controller="AdminHome" asp-action="Dashboard">
                             <i class="bi bi-speedometer2"></i>
                             <span>Dashboard</span>
                         </a>
@@ -137,7 +137,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link sidebar-link" asp-controller="Bookings" asp-action="GetBookingHistoried">
+                        <a class="nav-link sidebar-link" asp-area="Admin" asp-controller="BookingsManage" asp-action="Index">
                             <i class="bi bi-receipt"></i>
                             <span>Quản lý đơn đặt sân</span>
                         </a>

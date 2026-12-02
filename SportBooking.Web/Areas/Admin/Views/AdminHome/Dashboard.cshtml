@@ -1,0 +1,596 @@
+﻿@model IEnumerable<DashboardViewModel.UserSummaryDto>
+
+@{
+    ViewData["Title"] = "Dashboard";
+    var keyword = ViewBag.Keyword as string;
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<style>
+    .dashboard-page {
+        --db-green: var(--pitch-green, #16a34a);
+        --db-green-hover: var(--pitch-green-hover, #15803d);
+        --db-green-soft: #f0fdf4;
+        --db-border: #e2e8f0;
+        --db-text: #0f172a;
+        --db-muted: #64748b;
+    }
+
+    .dashboard-page h4 {
+        color: var(--db-text);
+        letter-spacing: -0.02em;
+    }
+
+    /* ===== Thẻ thống kê (Stat Cards) ===== */
+    .dashboard-page .stat-card {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid var(--db-border) !important;
+        border-radius: 14px;
+        background: #ffffff;
+        transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+
+    .dashboard-page .stat-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: var(--accent, #64748b);
+    }
+
+    .dashboard-page .stat-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--accent, var(--db-border)) !important;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, .07) !important;
+    }
+
+    .dashboard-page .stat-card .card-body {
+        padding: 1.15rem 1.25rem 1.15rem 1.45rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: .75rem;
+    }
+
+    .dashboard-page .stat-label {
+        font-size: .74rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .05em;
+        color: var(--db-muted);
+        margin-bottom: .2rem;
+    }
+
+    .dashboard-page .stat-value {
+        font-size: 1.75rem;
+        font-weight: 800;
+        line-height: 1.15;
+        color: var(--accent-text, var(--db-text));
+    }
+
+    .dashboard-page .stat-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        flex-shrink: 0;
+        background: var(--accent-soft, #f1f5f9);
+        color: var(--accent, #475569);
+    }
+
+    .dashboard-page .stat-users    { --accent: #475569; --accent-soft: #f1f5f9; --accent-text: #0f172a; }
+    .dashboard-page .stat-venues   { --accent: #2563eb; --accent-soft: #eff6ff; --accent-text: #1d4ed8; }
+    .dashboard-page .stat-fields   { --accent: #16a34a; --accent-soft: #dcfce7; --accent-text: #15803d; }
+    .dashboard-page .stat-bookings { --accent: #d97706; --accent-soft: #fef3c7; --accent-text: #b45309; }
+
+    /* ===== Card chứa bảng ===== */
+    .dashboard-page .main-card {
+        border: 1px solid var(--db-border) !important;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    /* ===== Thanh tìm kiếm (đồng bộ 44px với các trang Admin khác) ===== */
+    .dashboard-page .search-group .input-group-text,
+    .dashboard-page .search-group .form-control,
+    .dashboard-page .search-group .btn-clear,
+    .dashboard-page .btn-search {
+        height: 44px;
+        font-size: .92rem;
+    }
+
+    .dashboard-page .search-group .input-group-text {
+        border-color: var(--db-border);
+        border-radius: 10px 0 0 10px;
+        background: #fff;
+        color: var(--db-muted);
+    }
+
+    .dashboard-page .search-group .form-control {
+        border-color: var(--db-border);
+        color: var(--db-text);
+    }
+
+    .dashboard-page .search-group .form-control:last-child {
+        border-radius: 0 10px 10px 0;
+    }
+
+    .dashboard-page .search-group .btn-clear {
+        border-color: var(--db-border);
+        border-radius: 0 10px 10px 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--db-muted);
+    }
+
+    .dashboard-page .search-group:focus-within .input-group-text,
+    .dashboard-page .search-group:focus-within .form-control,
+    .dashboard-page .search-group:focus-within .btn-clear {
+        border-color: var(--db-green);
+        box-shadow: none;
+    }
+
+    .dashboard-page .search-group:focus-within {
+        border-radius: 10px;
+        box-shadow: 0 0 0 .2rem rgba(22, 163, 74, .15);
+    }
+
+    .dashboard-page .btn-search {
+        background-color: var(--db-green);
+        border-color: var(--db-green);
+        border-radius: 10px;
+        font-weight: 600;
+        padding: 0 1.25rem;
+        transition: all .15s ease;
+    }
+
+    .dashboard-page .btn-search:hover {
+        background-color: var(--db-green-hover);
+        border-color: var(--db-green-hover);
+        transform: translateY(-1px);
+    }
+
+    /* ===== Bảng người dùng ===== */
+    .dashboard-page .table-responsive {
+        border: 1px solid var(--db-border);
+        border-radius: 12px;
+    }
+
+    .dashboard-page #userTable {
+        min-width: 860px;
+        font-size: .92rem;
+    }
+
+    .dashboard-page #userTable thead th {
+        background: #f8fafc;
+        font-size: .76rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .04em;
+        color: #475569;
+        white-space: nowrap;
+        padding: .9rem 1rem;
+        border-bottom: 1px solid var(--db-border);
+    }
+
+    .dashboard-page #userTable tbody td {
+        padding: .9rem 1rem;
+        border-bottom: 1px solid #f1f5f9;
+        color: #334155;
+        vertical-align: middle;
+    }
+
+    .dashboard-page #userTable tbody tr {
+        transition: background-color .15s ease;
+    }
+
+    .dashboard-page #userTable.table-hover tbody tr:not(.collapse):hover {
+        background-color: var(--db-green-soft);
+    }
+
+    /* Avatar chữ cái đầu người dùng */
+    .dashboard-page .user-avatar {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: #e2e8f0;
+        color: #1e293b;
+        font-weight: 700;
+        font-size: .9rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    /* ===== Badge số lượng ===== */
+    .dashboard-page .count-badge {
+        min-width: 2.35rem;
+        font-size: .82rem;
+        font-weight: 700;
+        padding: .38rem .7rem;
+        border-radius: 999px;
+        display: inline-block;
+    }
+
+    .dashboard-page .badge-venue   { background: #eff6ff; color: #1d4ed8; }
+    .dashboard-page .badge-field   { background: #dcfce7; color: #15803d; }
+    .dashboard-page .badge-booking { background: #fef3c7; color: #b45309; }
+
+    /* ===== Nút xem cụm sân ===== */
+    .dashboard-page .btn-toggle-venues {
+        border-radius: 8px;
+        font-weight: 500;
+        white-space: nowrap;
+        border-color: #cbd5e1;
+        color: #334155;
+        background: #fff;
+        transition: all .15s ease;
+    }
+
+    .dashboard-page .btn-toggle-venues:hover,
+    .dashboard-page .btn-toggle-venues[aria-expanded="true"] {
+        background: var(--db-green);
+        border-color: var(--db-green);
+        color: #fff;
+    }
+
+    .dashboard-page .btn-toggle-venues .bi-chevron-down {
+        display: inline-block;
+        transition: transform .2s ease;
+    }
+
+    .dashboard-page .btn-toggle-venues[aria-expanded="true"] .bi-chevron-down {
+        transform: rotate(180deg);
+    }
+
+    /* ===== Khu vực chi tiết cụm sân ===== */
+    .dashboard-page .venue-detail {
+        background: #f8fafc !important;
+        padding: 1rem 1.25rem !important;
+        border-top: 0;
+    }
+
+    .dashboard-page .venue-item {
+        background: #ffffff;
+        border: 1px solid var(--db-border);
+        border-left: 3px solid var(--db-green);
+        border-radius: 10px;
+        padding: .75rem .9rem;
+        transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    }
+
+    .dashboard-page .venue-item:hover {
+        transform: translateY(-1px);
+        border-color: var(--db-green);
+        box-shadow: 0 4px 12px rgba(22, 163, 74, .1);
+    }
+
+    /* ===== Tablet (<= 991.98px) ===== */
+    @@media (max-width: 991.98px) {
+        .dashboard-page #userTable thead th,
+        .dashboard-page #userTable tbody td {
+            padding: .75rem;
+        }
+        .dashboard-page #userTable {
+            min-width: 760px;
+        }
+    }
+
+    /* ===== Mobile (<= 767.98px): bảng -> thẻ ===== */
+    @@media (max-width: 767.98px) {
+        .dashboard-page form.d-flex {
+            flex-direction: column;
+        }
+        .dashboard-page .btn-search {
+            width: 100%;
+        }
+
+        .dashboard-page .table-responsive {
+            border: 0;
+            overflow: visible;
+        }
+        .dashboard-page #userTable {
+            min-width: 0;
+        }
+        .dashboard-page #userTable thead {
+            display: none;
+        }
+        .dashboard-page #userTable,
+        .dashboard-page #userTable tbody,
+        .dashboard-page #userTable tr,
+        .dashboard-page #userTable td {
+            display: block;
+            width: 100%;
+        }
+
+        .dashboard-page #userTable tbody tr {
+            background: #fff;
+            border: 1px solid var(--db-border);
+            border-radius: 12px;
+            margin-bottom: .85rem;
+            padding: .35rem 0;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, .04);
+        }
+        .dashboard-page #userTable tbody td {
+            position: relative;
+            padding: .55rem 1rem .55rem 7rem;
+            border: 0;
+            text-align: left !important;
+            min-height: 2.4rem;
+        }
+        .dashboard-page #userTable tbody td::before {
+            content: attr(data-label);
+            position: absolute;
+            left: 1rem;
+            top: .65rem;
+            width: 5.5rem;
+            font-size: .7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .03em;
+            color: var(--db-muted);
+        }
+
+        .dashboard-page #userTable tbody td:last-child {
+            padding: .65rem 1rem .5rem;
+            border-top: 1px dashed var(--db-border);
+            margin-top: .35rem;
+        }
+        .dashboard-page #userTable tbody td:last-child::before {
+            display: none;
+        }
+        .dashboard-page #userTable tbody td:last-child .btn {
+            width: 100%;
+        }
+
+        .dashboard-page #userTable tbody tr.collapse:not(.show) {
+            display: none;
+        }
+        .dashboard-page #userTable tbody tr.collapse.show {
+            margin-top: -.5rem;
+            background: #f8fafc;
+            box-shadow: none;
+        }
+        .dashboard-page #userTable tbody tr.collapse td.venue-detail {
+            padding: .75rem .85rem !important;
+            margin-top: 0;
+            border-top: 0;
+            min-height: 0;
+        }
+        .dashboard-page #userTable tbody tr.collapse td.venue-detail::before {
+            display: none;
+        }
+
+        .dashboard-page #userTable tbody tr:not(.collapse):has(td[colspan]) td {
+            padding: 1.5rem 1rem;
+            text-align: center !important;
+        }
+        .dashboard-page #userTable tbody tr:not(.collapse):has(td[colspan]) td::before {
+            display: none;
+        }
+    }
+
+    @@media (max-width: 575.98px) {
+        .dashboard-page h4 {
+            font-size: 1.15rem;
+        }
+        .dashboard-page .stat-value {
+            font-size: 1.4rem;
+        }
+        .dashboard-page .stat-icon {
+            width: 38px;
+            height: 38px;
+            font-size: 1.05rem;
+        }
+        .dashboard-page .stat-card .card-body {
+            padding: .85rem .95rem .85rem 1.15rem;
+        }
+        .dashboard-page #userTable tbody td {
+            padding-left: 6.25rem;
+        }
+        .dashboard-page #userTable tbody td::before {
+            width: 4.8rem;
+            font-size: .68rem;
+        }
+        .dashboard-page .main-card > .card-body {
+            padding: .85rem;
+        }
+    }
+</style>
+
+<div class="dashboard-page">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h4 class="fw-bold mb-1">Dashboard</h4>
+            <small class="text-muted">Tổng quan người dùng, cụm sân và đơn đặt sân</small>
+        </div>
+    </div>
+
+    <!-- 4 thẻ thống kê -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+            <div class="card shadow-sm h-100 stat-card stat-users">
+                <div class="card-body">
+                    <div>
+                        <div class="stat-label">Người dùng</div>
+                        <div class="stat-value">@Model.Count()</div>
+                    </div>
+                    <span class="stat-icon"><i class="bi bi-people-fill"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="card shadow-sm h-100 stat-card stat-venues">
+                <div class="card-body">
+                    <div>
+                        <div class="stat-label">Cụm sân</div>
+                        <div class="stat-value">@Model.Sum(x => x.VenueCount)</div>
+                    </div>
+                    <span class="stat-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="card shadow-sm h-100 stat-card stat-fields">
+                <div class="card-body">
+                    <div>
+                        <div class="stat-label">Sân bóng</div>
+                        <div class="stat-value">@Model.Sum(x => x.FieldCount)</div>
+                    </div>
+                    <span class="stat-icon"><i class="bi bi-grid-1x2-fill"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="card shadow-sm h-100 stat-card stat-bookings">
+                <div class="card-body">
+                    <div>
+                        <div class="stat-label">Đơn đặt sân</div>
+                        <div class="stat-value">@Model.Sum(x => x.BookingCount)</div>
+                    </div>
+                    <span class="stat-icon"><i class="bi bi-receipt-cutoff"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bảng danh sách người dùng -->
+    <div class="card shadow-sm main-card">
+        <div class="card-body">
+            <div class="row g-2 mb-3">
+                <div class="col-md-8 col-lg-6">
+                    <form method="get" asp-action="Dashboard" class="d-flex gap-2">
+                        <div class="input-group search-group">
+                            <span class="input-group-text">
+                                <i class="bi bi-search"></i>
+                            </span>
+                            <input type="text"
+                                   name="keyword"
+                                   value="@keyword"
+                                   class="form-control border-start-0"
+                                   placeholder="Tên, email, SĐT, mã đơn, cụm sân, địa chỉ, tên sân..." />
+                            @if (!string.IsNullOrWhiteSpace(keyword))
+                            {
+                                <a asp-action="Dashboard" class="btn btn-outline-secondary btn-clear" title="Xóa tìm kiếm">
+                                    <i class="bi bi-x-lg"></i>
+                                </a>
+                            }
+                        </div>
+                        <button type="submit" class="btn btn-success btn-search text-nowrap">Tìm kiếm</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0" id="userTable">
+                    <thead>
+                        <tr>
+                            <th>Người dùng</th>
+                            <th>Liên hệ</th>
+                            <th class="text-center">Cụm sân</th>
+                            <th class="text-center">Sân bóng</th>
+                            <th class="text-center">Đơn đặt</th>
+                            <th class="text-end">Chi tiết</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="6" class="text-center text-muted py-4">
+                                    Không tìm thấy kết quả phù hợp.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            foreach (var u in Model)
+                            {
+                                var initial = !string.IsNullOrWhiteSpace(u.FullName)
+                                    ? u.FullName.Trim()[0].ToString().ToUpper()
+                                    : "?";
+
+                                <tr>
+                                    <td data-label="Người dùng">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <span class="user-avatar">@initial</span>
+                                            <div>
+                                                <div class="fw-semibold text-dark">@u.FullName</div>
+                                                <small class="text-muted">#@u.Id</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td data-label="Liên hệ">
+                                        <div>@u.Email</div>
+                                        <small class="text-muted">
+                                            <i class="bi bi-telephone me-1"></i>@u.Phone
+                                        </small>
+                                    </td>
+                                    <td data-label="Cụm sân" class="text-center">
+                                        <span class="count-badge badge-venue">@u.VenueCount</span>
+                                    </td>
+                                    <td data-label="Sân bóng" class="text-center">
+                                        <span class="count-badge badge-field">@u.FieldCount</span>
+                                    </td>
+                                    <td data-label="Đơn đặt" class="text-center">
+                                        <span class="count-badge badge-booking">@u.BookingCount</span>
+                                    </td>
+                                    <td data-label="" class="text-end">
+                                        @if (u.VenueCount > 0)
+                                        {
+                                            <button class="btn btn-sm btn-toggle-venues"
+                                                    type="button"
+                                                    data-bs-toggle="collapse"
+                                                    data-bs-target="#venues-@u.Id"
+                                                    aria-expanded="false">
+                                                <i class="bi bi-chevron-down me-1"></i> Xem cụm sân
+                                            </button>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted small">—</span>
+                                        }
+                                    </td>
+                                </tr>
+
+                                @if (u.VenueCount > 0)
+                                {
+                                    <tr class="collapse" id="venues-@u.Id">
+                                        <td colspan="6" class="venue-detail">
+                                            <div class="row g-2 py-1">
+                                                @foreach (var v in u.Venues)
+                                                {
+                                                    <div class="col-md-6 col-lg-4">
+                                                        <div class="venue-item h-100">
+                                                            <div class="fw-semibold text-dark">@v.Name</div>
+                                                            <div class="small text-muted mt-1">
+                                                                <i class="bi bi-geo-alt me-1"></i>@v.Address
+                                                            </div>
+                                                            <span class="count-badge badge-field mt-2">
+                                                                @v.FieldCount sân
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                }
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>

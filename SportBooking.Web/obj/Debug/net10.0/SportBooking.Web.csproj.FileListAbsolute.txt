@@ -239,3 +239,4 @@ D:\Ki_7\Clean Architecture\SportBooking\SportBooking.Web\obj\Debug\net10.0\compr
 D:\Ki_7\Clean Architecture\SportBooking\SportBooking.Web\obj\Debug\net10.0\compressed\tvc5ipho43-{0}-m9qm4tazc0-m9qm4tazc0.gz
 D:\Ki_7\Clean Architecture\SportBooking\SportBooking.Web\obj\Debug\net10.0\compressed\ix59timn1g-{0}-jjsuc0puko-jjsuc0puko.gz
 D:\Ki_7\Clean Architecture\SportBooking\SportBooking.Web\obj\Debug\net10.0\compressed\m8pch8e402-{0}-9vr69e8ynj-9vr69e8ynj.gz
+D:\Ki_7\Clean Architecture\SportBooking\SportBooking.Web\obj\Debug\net10.0\compressed\kgxqvb6y4k-{0}-z8i5hfvdsa-z8i5hfvdsa.gz

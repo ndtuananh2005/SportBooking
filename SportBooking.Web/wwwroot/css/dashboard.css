@@ -1,0 +1,336 @@
+﻿body {
+}
+.dashboard-page {
+    --db-green: #198754;
+    --db-green-soft: #eef8f2;
+    --db-border: #e9ecef;
+}
+
+    .dashboard-page h4 {
+        letter-spacing: -0.01em;
+    }
+
+    /* ===== Thẻ thống kê ===== */
+    .dashboard-page .stat-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 14px;
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+
+        .dashboard-page .stat-card::before { /* thanh màu bên trái */
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--accent, #6c757d);
+        }
+
+        .dashboard-page .stat-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, .08) !important;
+        }
+
+        .dashboard-page .stat-card .card-body {
+            padding: 1rem 1.15rem 1rem 1.35rem;
+        }
+
+        .dashboard-page .stat-card .text-muted {
+            font-size: .72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .05em;
+        }
+
+        .dashboard-page .stat-card .fs-3 {
+            line-height: 1.25;
+        }
+
+    .dashboard-page .stat-users {
+        --accent: #6c757d;
+    }
+
+    .dashboard-page .stat-venues {
+        --accent: #0d6efd;
+    }
+
+    .dashboard-page .stat-fields {
+        --accent: #198754;
+    }
+
+    .dashboard-page .stat-bookings {
+        --accent: #ffc107;
+    }
+
+    /* ===== Card chứa bảng ===== */
+    .dashboard-page > .card {
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    /* ===== Ô tìm kiếm ===== */
+    .dashboard-page .form-control {
+        height: 42px;
+    }
+
+        .dashboard-page .form-control:focus {
+            border-color: var(--db-green);
+            box-shadow: 0 0 0 .2rem rgba(25, 135, 84, .15);
+        }
+
+    .dashboard-page .input-group:focus-within .input-group-text {
+        border-color: var(--db-green);
+    }
+
+    .dashboard-page .btn-success {
+        height: 42px;
+        border-radius: 8px;
+    }
+
+    /* ===== Bảng ===== */
+    .dashboard-page .table-responsive {
+        border: 1px solid var(--db-border);
+        border-radius: 10px;
+    }
+
+    .dashboard-page #userTable {
+        min-width: 860px;
+    }
+
+        .dashboard-page #userTable thead th {
+            background: #f8f9fa;
+            font-size: .75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            color: #6c757d;
+            white-space: nowrap;
+            padding: .85rem 1rem;
+            border-bottom: 1px solid var(--db-border);
+        }
+
+        .dashboard-page #userTable tbody td {
+            padding: .9rem 1rem;
+            vertical-align: middle;
+        }
+
+        .dashboard-page #userTable tbody tr {
+            transition: background-color .15s ease;
+        }
+
+        .dashboard-page #userTable.table-hover tbody tr:not(.collapse):hover {
+            background-color: var(--db-green-soft);
+        }
+
+    /* ===== Badge số lượng ===== */
+    .dashboard-page .badge.rounded-pill {
+        min-width: 2.2rem;
+        font-size: .82rem;
+        font-weight: 600;
+        padding: .4rem .7rem;
+    }
+
+    /* ===== Nút xem cụm sân ===== */
+    .dashboard-page .btn-outline-primary {
+        border-radius: 8px;
+        white-space: nowrap;
+    }
+
+        .dashboard-page .btn-outline-primary[aria-expanded="true"] .bi-chevron-down {
+            transform: rotate(180deg);
+        }
+
+        .dashboard-page .btn-outline-primary .bi-chevron-down {
+            display: inline-block;
+            transition: transform .2s ease;
+        }
+
+    /* ===== Chi tiết cụm sân ===== */
+    .dashboard-page .venue-detail {
+        padding: .85rem 1rem !important;
+        border-top: 0;
+    }
+
+        .dashboard-page .venue-detail .border.rounded-3 {
+            transition: border-color .15s ease, box-shadow .15s ease;
+        }
+
+            .dashboard-page .venue-detail .border.rounded-3:hover {
+                border-color: var(--db-green) !important;
+                box-shadow: 0 2px 8px rgba(25, 135, 84, .12);
+            }
+
+/* ===== Tablet (<= 991.98px) ===== */
+@media (max-width: 991.98px) {
+    .dashboard-page #userTable thead th,
+    .dashboard-page #userTable tbody td {
+        padding: .7rem .75rem;
+    }
+
+    .dashboard-page #userTable {
+        min-width: 760px;
+    }
+}
+
+/* ===== Mobile (<= 767.98px): bảng -> thẻ ===== */
+@media (max-width: 767.98px) {
+    .dashboard-page form.d-flex {
+        flex-direction: column;
+    }
+
+    .dashboard-page .btn-success {
+        width: 100%;
+    }
+
+    .dashboard-page .table-responsive {
+        border: 0;
+        overflow: visible;
+    }
+
+    .dashboard-page #userTable {
+        min-width: 0;
+    }
+
+        .dashboard-page #userTable thead {
+            display: none;
+        }
+
+        .dashboard-page #userTable,
+        .dashboard-page #userTable tbody,
+        .dashboard-page #userTable tr,
+        .dashboard-page #userTable td {
+            display: block;
+            width: 100%;
+        }
+
+            .dashboard-page #userTable tbody tr {
+                background: #fff;
+                border: 1px solid var(--db-border);
+                border-radius: 12px;
+                margin-bottom: .85rem;
+                padding: .35rem 0;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+            }
+
+            .dashboard-page #userTable tbody td {
+                position: relative;
+                padding: .55rem 1rem .55rem 7rem;
+                border: 0;
+                text-align: left !important;
+                min-height: 2.4rem;
+            }
+
+                .dashboard-page #userTable tbody td::before {
+                    content: attr(data-label);
+                    position: absolute;
+                    left: 1rem;
+                    top: .62rem;
+                    width: 5.5rem;
+                    font-size: .72rem;
+                    font-weight: 600;
+                    text-transform: uppercase;
+                    letter-spacing: .03em;
+                    color: #6c757d;
+                }
+
+                /* Ô nút "Xem cụm sân" */
+                .dashboard-page #userTable tbody td:last-child {
+                    padding: .6rem 1rem .5rem;
+                    border-top: 1px dashed var(--db-border);
+                    margin-top: .35rem;
+                }
+
+                    .dashboard-page #userTable tbody td:last-child::before {
+                        display: none;
+                    }
+
+                    .dashboard-page #userTable tbody td:last-child .btn {
+                        width: 100%;
+                    }
+
+            /* Dòng chi tiết: ẩn khi chưa mở, dính liền dưới thẻ khi mở */
+            .dashboard-page #userTable tbody tr.collapse:not(.show) {
+                display: none;
+            }
+
+            .dashboard-page #userTable tbody tr.collapse.show {
+                margin-top: -.5rem;
+                background: #f8f9fa;
+                box-shadow: none;
+            }
+
+            .dashboard-page #userTable tbody tr.collapse td.venue-detail {
+                padding: .75rem .85rem !important;
+                margin-top: 0;
+                border-top: 0;
+                min-height: 0;
+            }
+
+                .dashboard-page #userTable tbody tr.collapse td.venue-detail::before {
+                    display: none;
+                }
+
+            /* Dòng "Không tìm thấy" */
+            .dashboard-page #userTable tbody tr:not(.collapse):has(td[colspan]) td {
+                padding: 1.5rem 1rem;
+                text-align: center !important;
+            }
+
+                .dashboard-page #userTable tbody tr:not(.collapse):has(td[colspan]) td::before {
+                    display: none;
+                }
+}
+
+/* ===== Mobile nhỏ (<= 575.98px) ===== */
+@media (max-width: 575.98px) {
+    .dashboard-page h4 {
+        font-size: 1.15rem;
+    }
+
+    .dashboard-page .stat-card .fs-3 {
+        font-size: 1.4rem !important;
+    }
+
+    .dashboard-page .stat-card .card-body {
+        padding: .8rem .9rem .8rem 1.1rem;
+    }
+
+    .dashboard-page #userTable tbody td {
+        padding-left: 6.25rem;
+    }
+
+        .dashboard-page #userTable tbody td::before {
+            width: 4.8rem;
+            font-size: .68rem;
+        }
+
+    .dashboard-page > .card > .card-body {
+        padding: .85rem;
+    }
+}
+
+.dashboard-page .bg-primary-subtle {
+    background-color: #cfe2ff !important;
+}
+
+.dashboard-page .text-primary-emphasis {
+    color: #052c65 !important;
+}
+
+.dashboard-page .bg-success-subtle {
+    background-color: #d1e7dd !important;
+}
+
+.dashboard-page .text-success-emphasis {
+    color: #0a3622 !important;
+}
+
+.dashboard-page .bg-warning-subtle {
+    background-color: #fff3cd !important;
+}
+
+.dashboard-page .text-warning-emphasis {
+    color: #664d03 !important;
+}

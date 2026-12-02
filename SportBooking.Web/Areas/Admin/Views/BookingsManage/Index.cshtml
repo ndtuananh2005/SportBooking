@@ -1,0 +1,288 @@
+﻿@using SportBooking.Application.Bookings.Dtos
+@using SportBooking.Domain.Enums
+
+
+
+@model IEnumerable<SportBooking.Application.Bookings.Dtos.BookingDto>
+
+@{
+    ViewData["Title"] = "Quản lý đơn đặt sân";
+    var keyword = ViewBag.Keyword as string;
+    Layout = "~/Views/Shared/_AdminLayout.cshtml"; 
+}
+<style>
+    .booking-page {
+        --bk-green: #198754;
+        --bk-green-soft: #eef8f2;
+        --bk-border: #e9ecef;
+    }
+
+        .booking-page h4 {
+            letter-spacing: -0.01em;
+        }
+
+        .booking-page #visibleCount {
+            font-weight: 700;
+            color: var(--bk-green);
+        }
+
+        .booking-page .card {
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .booking-page .form-control,
+        .booking-page .form-select {
+            height: 42px;
+        }
+
+            .booking-page .form-control:focus,
+            .booking-page .form-select:focus {
+                border-color: var(--bk-green);
+                box-shadow: 0 0 0 .2rem rgba(25, 135, 84, .15);
+            }
+
+        .booking-page .input-group:focus-within .input-group-text {
+            border-color: var(--bk-green);
+        }
+
+        .booking-page .btn-success {
+            height: 42px;
+            border-radius: 8px;
+        }
+
+        .booking-page .table-responsive {
+            max-height: 70vh; 
+            border: 1px solid var(--bk-border);
+            border-radius: 10px;
+        }
+
+        .booking-page #bookingTable {
+            min-width: 900px; 
+        }
+
+        .booking-page .table thead th {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            background: #f8f9fa;
+            font-size: .75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            color: #6c757d;
+            white-space: nowrap;
+            padding: .85rem 1rem;
+            border-bottom: 1px solid var(--bk-border);
+        }
+
+        .booking-page .table tbody td {
+            padding: .9rem 1rem;
+            vertical-align: middle;
+        }
+
+        .booking-page .table tbody tr {
+            transition: background-color .15s ease;
+        }
+
+        .booking-page .table-hover tbody tr:hover {
+            background-color: var(--bk-green-soft);
+        }
+
+        .booking-page .badge.rounded-pill {
+            font-size: .78rem;
+            font-weight: 500;
+            padding: .45rem .8rem !important;
+        }
+
+        .booking-page .btn-outline-primary {
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+            .booking-page .btn-outline-primary:hover {
+                transform: translateY(-1px);
+                box-shadow: 0 2px 6px rgba(13, 110, 253, .25);
+            }
+</style>
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h4 class="fw-bold mb-1">Danh sách đơn đặt sân</h4>
+        <small class="text-muted">Tổng cộng: <span id="visibleCount">@Model.Count()</span> đơn</small>
+    </div>
+</div>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="card border-0 shadow-sm">
+    <div class="card-body">
+        <div class="row g-2 mb-3 align-items-center">
+            <div class="col-md-6">
+                <form method="get" asp-action="Index" class="d-flex gap-2">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="text"
+                               name="keyword"
+                               value="@keyword"
+                               class="form-control border-start-0"
+                               placeholder="Tìm theo tên khách, SĐT, tên sân, cụm sân..." />
+                        @if (!string.IsNullOrWhiteSpace(keyword))
+                        {
+                            <a asp-action="Index" class="btn btn-outline-secondary" title="Xóa tìm kiếm">
+                                <i class="bi bi-x-lg"></i>
+                            </a>
+                        }
+                    </div>
+                    <button type="submit" class="btn btn-success px-3 text-nowrap">
+                        Tìm kiếm
+                    </button>
+                </form>
+            </div>
+
+            <div class="col-md-3 ms-auto">
+                <select id="statusFilter" class="form-select">
+                    <option value="">Tất cả trạng thái</option>
+                    <option value="@BookingStatus.Pending">Chờ xác nhận</option>
+                    <option value="@BookingStatus.Confirmed">Đã xác nhận</option>
+                    <option value="@BookingStatus.Completed">Hoàn thành</option>
+                    <option value="@BookingStatus.Cancelled">Đã hủy</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0" id="bookingTable">
+                <thead class="table-light">
+                    <tr>
+                        <th>Mã đơn</th>
+                        <th>Khách hàng</th>
+                        <th>Sân bóng</th>
+                        <th>Thời gian đá</th>
+                        <th>Tổng tiền</th>
+                        <th>Trạng thái</th>
+                        <th class="text-end">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (!Model.Any())
+                    {
+                        <tr>
+                            <td colspan="7" class="text-center text-muted py-4">
+                                Không tìm thấy đơn đặt sân nào.
+                            </td>
+                        </tr>
+                    }
+                    else
+                    {
+                        foreach (var item in Model)
+                        {
+                           @*  var statusBadge = item.Status.ToString().ToLower() switch
+                            {
+                                "confirmed" or "đã xác nhận" => new { Class = "bg-success", Icon = "bi-check-circle", Label = "Đã xác nhận" },
+                                "pending" or "chờ xác nhận" => new { Class = "bg-warning text-dark", Icon = "bi-hourglass-split", Label = "Chờ xác nhận" },
+                                "cancelled" or "đã hủy" => new { Class = "bg-danger", Icon = "bi-x-circle", Label = "Đã hủy" },
+                                "completed" or "hoàn thành" => new { Class = "bg-info text-dark", Icon = "bi-trophy", Label = "Hoàn thành" }
+                            }; *@
+                            var (statusLabel, statusClass, statusIcon) = item.Status switch
+                            {
+                                BookingStatus.Pending => ("Chờ xác nhận", "bg-warning text-dark", "bi-hourglass-split"),
+                                BookingStatus.Confirmed => ("Đã xác nhận", "bg-primary text-white", "bi-check-circle-fill"),
+                                BookingStatus.Completed => ("Hoàn thành", "bg-success text-white", "bi-trophy-fill"),
+                                BookingStatus.Cancelled => ("Đã hủy", "bg-danger text-white", "bi-x-circle-fill"),
+                                _ => (item.Status.ToString(), "bg-secondary text-white", "bi-info-circle")
+                            };
+
+                            <tr data-status="@item.Status">
+                                <td>
+                                    <div class="fw-bold">#@item.Id</div>
+                                    <small class="text-muted">@item.CreatedAt.ToString("dd/MM/yyyy HH:mm")</small>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">@item.UserName</div>
+                                    <small class="text-muted">
+                                        <i class="bi bi-telephone me-1"></i>@item.UserPhone
+                                    </small>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">@item.FieldName</div>
+                                    <div class="small text-muted">@item.VenueName</div>
+                                    <div class="small text-muted text-truncate" style="max-width: 220px;" title="@item.VenueAddress">
+                                        <i class="bi bi-geo-alt me-1"></i>@item.VenueAddress
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">@item.StartAt.ToString("dd/MM/yyyy")</div>
+                                    <span class="badge bg-light text-dark border">
+                                        @item.StartAt.ToString("HH:mm") - @item.EndAt.ToString("HH:mm")
+                                    </span>
+                                </td>
+                                <td class="fw-bold text-success text-nowrap">
+                                    @item.TotalPrice.ToString("N0") đ
+                                </td>
+                                <td>
+                                    <span class="badge @statusClass rounded-pill px-3 py-2 d-inline-flex align-items-center gap-1">
+                                        <i class="bi @statusIcon"></i>
+                                        <span>@statusLabel</span>
+                                    </span>
+                                    @if (!string.IsNullOrWhiteSpace(item.Note))
+                                    {
+                                        <div class="small text-muted mt-1 text-truncate" style="max-width: 160px;" title="@item.Note">
+                                            <i class="bi bi-chat-left-text me-1"></i>@item.Note
+                                        </div>
+                                    }
+                                </td>
+                                <td class="text-end">
+                                    <a class="btn btn-sm btn-outline-primary"
+                                       asp-area=""
+                                       asp-controller="Bookings"
+                                       asp-action="Details"
+                                       asp-route-id="@item.Id"
+                                       title="Xem chi tiết & cập nhật trạng thái">
+                                        <i class="bi bi-eye me-1"></i> Chi tiết
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const statusFilter = document.getElementById('statusFilter');
+        const rows = document.querySelectorAll('#bookingTable tbody tr[data-status]');
+        const visibleCount = document.getElementById('visibleCount');
+
+        statusFilter.addEventListener('change', function () {
+            const selected = this.value;
+            let count = 0;
+
+            rows.forEach(row => {
+                const match = !selected || row.getAttribute('data-status') === selected;
+                row.style.display = match ? '' : 'none';
+                if (match) count++;
+            });
+
+            visibleCount.textContent = count;
+        });
+    </script>
+}
