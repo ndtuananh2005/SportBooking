@@ -86,14 +86,12 @@
 </style>
 
 <div class="container py-4">
-    <!-- Nút quay lại -->
     <div class="mb-3">
         <a asp-action="Index" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
             <i class="bi bi-arrow-left me-1"></i> Quay lại danh sách cụm sân
         </a>
     </div>
 
-    <!-- Banner tên cụm sân -->
     <div class="venue-detail-banner">
         <h2 class="fw-bold mb-1">@venueName</h2>
         <p class="mb-0 opacity-75">
@@ -101,7 +99,6 @@
         </p>
     </div>
 
-    <!-- Danh sách sân con -->
     @if (!Model.Any())
     {
         <div class="text-center py-5 bg-white rounded-4 shadow-sm">

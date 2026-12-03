@@ -12,7 +12,6 @@ namespace SportBooking.Infrastructure.Services
 
         public ImageStorageService(string webRootPath)
         {
-            // Đảm bảo luôn có thư mục gốc để lưu ảnh
             _webRootPath = string.IsNullOrWhiteSpace(webRootPath)
                 ? Path.Combine(Directory.GetCurrentDirectory(), "wwwroot")
                 : webRootPath;
@@ -49,7 +48,13 @@ namespace SportBooking.Infrastructure.Services
                 await fileStream.CopyToAsync(outputStream, cancellationToken);
             }
 
-            return $"/uploads/{folderName}/{uniqueFileName}";
+            //return $"/uploads/{folderName}/{uniqueFileName}";
+            //var cleanFolder = folderName?.Trim('/');
+            //return string.IsNullOrEmpty(cleanFolder)
+            //    ? $"/uploads/{fileName}"
+            //    : $"/uploads/{cleanFolder}/{fileName}";
+
+            return uniqueFileName;
         }
 
        

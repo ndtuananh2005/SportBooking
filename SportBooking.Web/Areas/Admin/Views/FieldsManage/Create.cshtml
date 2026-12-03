@@ -1,0 +1,399 @@
+﻿@model CreateFieldViewModel
+@using SportBooking.Domain.Enums;
+@{
+    ViewData["Title"] = "Thêm sân con";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<style>
+    :root {
+        --vc-primary: #16a34a;
+        --vc-primary-hover: #15803d;
+        --vc-primary-soft: #f0fdf4;
+        --vc-bg: #f3f4f6;
+        --vc-surface: #ffffff;
+        --vc-border: #e5e7eb;
+        --vc-border-hover: #d1d5db;
+        --vc-text: #111827;
+        --vc-muted: #6b7280;
+        --vc-danger: #dc2626;
+        --vc-danger-bg: #fef2f2;
+        --vc-radius: 10px;
+    }
+
+    .vc-page {
+        min-height: calc(100vh - 80px);
+        padding: 32px 16px;
+        background: var(--vc-bg);
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .vc-card {
+        width: 100%;
+        max-width: 600px;
+        background: var(--vc-surface);
+        border: 1px solid var(--vc-border);
+        border-radius: 16px;
+        padding: 32px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .vc-header {
+        margin-bottom: 24px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--vc-border);
+    }
+
+    .vc-header h1 {
+        margin: 0 0 6px;
+        font-size: 1.45rem;
+        font-weight: 700;
+        color: var(--vc-text);
+        letter-spacing: -0.02em;
+    }
+
+    .vc-header p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: var(--vc-muted);
+    }
+
+    .vc-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Validation summary */
+    .vc-alert:not(:empty) {
+        padding: 12px 14px;
+        border-radius: var(--vc-radius);
+        background: var(--vc-danger-bg);
+        border: 1px solid #fecaca;
+        color: var(--vc-danger);
+        font-size: 0.875rem;
+    }
+
+    .vc-alert ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+
+    /* Form group & inputs */
+    .vc-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .vc-label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--vc-text);
+    }
+
+    .vc-input {
+        width: 100%;
+        height: 44px;
+        padding: 0 14px;
+        font-size: 0.95rem;
+        color: var(--vc-text);
+        background: #fff;
+        border: 1.5px solid var(--vc-border);
+        border-radius: var(--vc-radius);
+        outline: none;
+        transition: border-color 0.15s, box-shadow 0.15s;
+        box-sizing: border-box;
+    }
+
+    .vc-input::placeholder {
+        color: #9ca3af;
+    }
+
+    .vc-input:hover {
+        border-color: var(--vc-border-hover);
+    }
+
+    .vc-input:focus {
+        border-color: var(--vc-primary);
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+    }
+
+    .vc-select {
+        appearance: none;
+        padding-right: 40px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 14px center;
+        cursor: pointer;
+    }
+
+    .vc-error {
+        font-size: 0.8rem;
+        color: var(--vc-danger);
+        min-height: 0;
+    }
+
+    /* Upload area */
+    .vc-file-input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        overflow: hidden;
+        pointer-events: none;
+    }
+
+    .vc-upload {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 190px;
+        overflow: hidden;
+        background: #f9fafb;
+        border: 2px dashed var(--vc-border);
+        border-radius: 12px;
+        cursor: pointer;
+        transition: border-color 0.15s, background 0.15s;
+    }
+
+    .vc-upload:hover,
+    .vc-group:has(.vc-file-input:focus-visible) .vc-upload {
+        border-color: var(--vc-primary);
+        background: var(--vc-primary-soft);
+    }
+
+    .vc-upload-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        padding: 24px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--vc-muted);
+        text-align: center;
+    }
+
+    .vc-upload-placeholder small {
+        font-weight: 400;
+        font-size: 0.8rem;
+        color: #9ca3af;
+    }
+
+    .vc-upload-icon {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .vc-upload-preview {
+        display: block;
+        width: 100%;
+        max-height: 280px;
+        object-fit: cover;
+    }
+
+    /* Switch */
+    .vc-switch {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 14px;
+        background: #f9fafb;
+        border: 1px solid var(--vc-border);
+        border-radius: var(--vc-radius);
+        cursor: pointer;
+        user-select: none;
+        transition: border-color 0.15s, background 0.15s;
+    }
+
+    .vc-switch:hover {
+        border-color: var(--vc-border-hover);
+    }
+
+    .vc-switch input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .vc-switch-track {
+        position: relative;
+        flex-shrink: 0;
+        width: 44px;
+        height: 24px;
+        background: #d1d5db;
+        border-radius: 999px;
+        transition: background 0.2s;
+    }
+
+    .vc-switch-track::after {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 18px;
+        height: 18px;
+        background: #fff;
+        border-radius: 50%;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+        transition: transform 0.2s;
+    }
+
+    .vc-switch input:checked + .vc-switch-track {
+        background: var(--vc-primary);
+    }
+
+    .vc-switch input:checked + .vc-switch-track::after {
+        transform: translateX(20px);
+    }
+
+    .vc-switch input:focus-visible + .vc-switch-track {
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.25);
+    }
+
+    .vc-switch-text {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--vc-text);
+    }
+
+    /* Actions */
+    .vc-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-top: 8px;
+        padding-top: 20px;
+        border-top: 1px solid var(--vc-border);
+    }
+
+    .vc-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 42px;
+        padding: 0 20px;
+        font-size: 0.925rem;
+        font-weight: 600;
+        border-radius: var(--vc-radius);
+        text-decoration: none;
+        cursor: pointer;
+        border: 1.5px solid transparent;
+        transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    }
+
+    .vc-btn:active {
+        transform: scale(0.98);
+    }
+
+    .vc-btn-primary {
+        background: var(--vc-primary);
+        color: #fff;
+    }
+
+    .vc-btn-primary:hover {
+        background: var(--vc-primary-hover);
+    }
+
+    .vc-btn-secondary {
+        background: #fff;
+        color: var(--vc-text);
+        border-color: var(--vc-border);
+    }
+
+    .vc-btn-secondary:hover {
+        background: #f9fafb;
+        border-color: var(--vc-border-hover);
+    }
+
+    
+</style>
+
+<div class="vc-page">
+    <div class="vc-card">
+        <div class="vc-header">
+            <h1>Thêm sân con</h1>
+            <p>Nhập thông tin sân con. Bảng giá có thể thiết lập sau.</p>
+        </div>
+
+        <form asp-action="Create" method="post" enctype="multipart/form-data" class="vc-form">
+            <input type="hidden" asp-for="VenueId" />
+            <div asp-validation-summary="ModelOnly" class="vc-alert"></div>
+
+            <div class="vc-group">
+                <label asp-for="FieldName" class="vc-label"></label>
+                <input asp-for="FieldName" class="vc-input" placeholder="VD: Sân số 1" autofocus />
+                <span asp-validation-for="FieldName" class="vc-error"></span>
+            </div>
+
+            <div class="vc-group">
+                <label asp-for="FieldType" class="vc-label"></label>
+                @* <select asp-for="FieldType" class="vc-input vc-select">
+                    <option value="">-- Chọn loại sân --</option>
+                    <option value="Sân 5">Sân 5 người</option>
+                    <option value="Sân 7">Sân 7 người</option>
+                    <option value="Sân 11">Sân 11 người</option>
+                </select> *@
+
+                <select asp-for="FieldType" class="vc-input vc-select">
+                    <option value="">-- Chọn loại sân --</option>
+                    @foreach (var type in Enum.GetValues(typeof(FieldType)).Cast<FieldType>())
+                    {
+                        <option value="@type">@type.ToString()</option>
+                    }
+                </select>
+                <span asp-validation-for="FieldType" class="vc-error"></span>
+            </div>
+
+            <div class="vc-group">
+                <label asp-for="ImageFile" class="vc-label"></label>
+                <label class="vc-upload" for="ImageFile">
+                    <img id="imagePreview" class="vc-upload-preview" alt="Xem trước ảnh" hidden />
+                    <div id="uploadPlaceholder" class="vc-upload-placeholder">
+                        <span class="vc-upload-icon">📷</span>
+                        <span>Bấm để chọn ảnh sân</span>
+                        <small>JPG, PNG, WEBP · tối đa 2MB</small>
+                    </div>
+                </label>
+                <input asp-for="ImageFile" type="file" accept=".jpg,.jpeg,.png,.webp" class="vc-file-input" />
+                <span asp-validation-for="ImageFile" class="vc-error"></span>
+            </div>
+
+            <div class="vc-group">
+                <label class="vc-switch">
+                    <input asp-for="IsActive" type="checkbox" />
+                    <span class="vc-switch-track"></span>
+                    <span class="vc-switch-text">Cho phép đặt sân này</span>
+                </label>
+            </div>
+
+            <div class="vc-actions">
+                <a asp-action="Index" class="vc-btn vc-btn-secondary">Hủy</a>
+                <button type="submit" class="vc-btn vc-btn-primary">Tạo sân</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        const input = document.getElementById('ImageFile');
+        const preview = document.getElementById('imagePreview');
+        const placeholder = document.getElementById('uploadPlaceholder');
+
+        input.addEventListener('change', () => {
+            const file = input.files[0];
+            if (!file) {
+                preview.hidden = true;
+                placeholder.hidden = false;
+                return;
+            }
+            preview.src = URL.createObjectURL(file);
+            preview.hidden = false;
+            placeholder.hidden = true;
+        });
+    </script>
+}

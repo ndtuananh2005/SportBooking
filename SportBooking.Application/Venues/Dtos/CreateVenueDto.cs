@@ -6,7 +6,8 @@ namespace SportBooking.Application.Venues.Dtos
 {
     public record CreateVenueDto
     (
-        int Id,
+        //int Id,
+        //int ownerId,
         string Name,
         string Address,
         string? Phone,

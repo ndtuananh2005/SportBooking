@@ -179,7 +179,6 @@
         font-weight: 600;
     }
 
-    /* Nút thao tác mở rộng chữ khi hover */
     .btn-expand {
         display: inline-flex;
         align-items: center;
@@ -218,13 +217,13 @@
                 <h2 class="h4 fw-bold mb-1">Quản lý sân con</h2>
                 <p class="mb-0 opacity-75">Danh sách các sân thể thao, phân loại và trạng thái hoạt động</p>
             </div>
-            <a asp-action="Create" class="btn btn-add shadow-sm">
+            <a asp-area="Admin" asp-controller="FieldsManage" asp-action="Create" asp-route-venueId="@ViewBag.VenueId" class="btn btn-add shadow-sm">
                 <i class="bi bi-plus-circle-fill me-1"></i> Thêm sân con
             </a>
         </div>
     </div>
 
-    @if (TempData["Success"] != null)
+    @* @if (TempData["Success"] != null)
     {
         <div class="alert alert-success alert-dismissible fade show rounded-3 mb-4" role="alert">
             <i class="bi bi-check-circle-fill me-2"></i>@TempData["Success"]
@@ -237,7 +236,7 @@
             <i class="bi bi-exclamation-circle-fill me-2"></i>@TempData["Error"]
             <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Đóng"></button>
         </div>
-    }
+    } *@
 
     <div class="row g-3 mb-4">
         <div class="col-md-4">
@@ -351,7 +350,7 @@
                                            class="btn btn-expand btn-action-edit" title="Chỉnh sửa">
                                             <i class="bi bi-pencil-square"></i>
                                         </a>
-                                        <button type="button"
+                                       @*  <button type="button"
                                                 class="btn btn-expand btn-action-delete"
                                                 title="Xóa"
                                                 data-bs-toggle="modal"
@@ -359,7 +358,12 @@
                                                 data-id="@item.id"
                                                 data-name="@item.FieldName">
                                             <i class="bi bi-trash3"></i>
-                                        </button>
+                                        </button> *@
+                                        <a asp-area="Admin" asp-action="Delete" asp-route-id="@item.id"
+                                           class="btn btn-expand btn-action-delete" title="Xóa"
+                                           onclick="return confirm('Bạn có chắc chắn muốn xóa sân này không?');">
+                                            <i class="bi bi-trash3"></i>
+                                        </a>
                                     </div>
                                 </td>
                             </tr>
@@ -377,7 +381,7 @@
     </div>
 </div>
 
-<div class="modal fade" id="deleteFieldModal" tabindex="-1" aria-hidden="true">
+@* <div class="modal fade" id="deleteFieldModal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content border-0 shadow rounded-4 p-2">
             <div class="modal-header border-bottom-0 pb-0">
@@ -397,9 +401,21 @@
             </div>
         </div>
     </div>
-</div>
+</div> *@
 
 @section Scripts {
+    @if (TempData["Success"] != null)
+    {
+        <script>
+            alert(@Json.Serialize(TempData["Success"]));
+        </script>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <script>
+            alert(@Json.Serialize(TempData["Error"]));
+        </script>
+    }
     <script>
         const deleteModal = document.getElementById('deleteFieldModal');
         deleteModal.addEventListener('show.bs.modal', function (event) {

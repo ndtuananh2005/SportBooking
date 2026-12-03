@@ -21,15 +21,74 @@ namespace SportBooking.Application.Venues
             _img = img;
         }
 
-        public Task<VenueDto> CreateVenueAsync(int ownerId, CreateVenueDto dto, CancellationToken ct = default)
+        public async Task<VenueDto> CreateVenueAsync(int OwnerId, CreateVenueDto dto, CancellationToken ct = default)
         {
-            throw new NotImplementedException();
+            var venue = new Venue
+            {
+                OwnerId = OwnerId,
+                Name = dto.Name,
+                Address = dto.Address,
+                Phone = dto.Phone,
+                OpenTime = dto.OpenTime,
+                CloseTime = dto.CloseTime,
+                IsActive = true
+            };
+            await _ctx.Venues.AddAsync(venue, ct);
+            await _ctx.SaveChangesAsync(ct);
+
+            return new VenueDto(
+                venue.Id,
+                venue.Name,
+                venue.Address,
+                venue.Phone,
+                venue.OpenTime,
+                venue.CloseTime,
+                0,
+                null,
+                null);
         }
 
-        public Task<VenueDto> EditVenueAsync(int userId, int id, UpdateVenueDto dto, CancellationToken ct = default)
+        public async Task<VenueDto> EditVenueAsync(int id, UpdateVenueDto dto, CancellationToken ct = default)
         {
-            throw new NotImplementedException();
+            var venue = await _ctx.Venues
+                            .Include(v => v.Fields)
+                                .ThenInclude(f => f.Prices)
+                            .FirstOrDefaultAsync(v => v.Id == id && v.IsActive, ct) ?? throw new NotFoundException("Không tìm thấy sân");
+
+            venue.Name = dto.Name;
+            venue.Address = dto.Address;
+            venue.Phone = dto.Phone;
+            venue.OpenTime = dto.OpenTime;
+            venue.CloseTime = dto.CloseTime;
+
+            try
+            {
+                await _ctx.SaveChangesAsync(ct);
+
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                throw new InvalidOperationException("Cập nhật cụm sân thất bại do xung đột đồng thời.");
+            }
+
+             var activeFields = venue.Fields.Where(f => f.IsActive).ToList();
+
+            return new VenueDto(
+                    venue.Id,
+                    venue.Name,
+                    venue.Address,
+                    venue.Phone,
+                    venue.OpenTime,
+                    venue.CloseTime,
+                    activeFields.Count,
+                    activeFields.SelectMany(f => f.Prices).Min(p => (decimal?)p.Price),
+                    activeFields
+                        .Where(f => f.ImageUrl != null)
+                        .OrderBy(f => f.Id)
+                        .Select(f => f.ImageUrl)
+                        .FirstOrDefault());
         }
+        
 
         public async Task<IReadOnlyList<VenueDto>> GetAllAsync(CancellationToken ct = default)
         {
@@ -76,9 +135,14 @@ namespace SportBooking.Application.Venues
                 .Select(f => new FieldDto(f.Id, v.Name, f.Name, f.FieldType,f.IsActive ,f.ImageUrl))
                 .ToList());
 
-        public Task<VenueDto> DeleteVenueAsync(int id, CancellationToken ct = default)
+        public async Task<VenueDto> DeleteVenueAsync(int id, CancellationToken ct = default)
         {
-            throw new NotImplementedException();
+            var venue = await _ctx.Venues
+                .Include(v => v.Fields)
+                .FirstOrDefaultAsync(v => v.Id == id, ct) ?? throw new InvalidOperationException("Không tìm thấy sân");
+            _ctx.Venues.Remove(venue);
+            await _ctx.SaveChangesAsync(ct);
+            return new VenueDto(venue.Id, venue.Name, venue.Address, venue.Phone, venue.OpenTime, venue.CloseTime, 0, null, null);
         }
     }
 }

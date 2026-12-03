@@ -1,0 +1,242 @@
+﻿@model UpdateViewModel
+@{
+    ViewData["Title"] = "Chỉnh sửa cụm sân";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<style>
+    .vc-page {
+    --vc-primary: #16a34a;
+    --vc-primary-dark: #15803d;
+    --vc-text: #1f2937;
+    --vc-muted: #6b7280;
+    --vc-border: #d1d5db;
+    --vc-danger: #dc2626;
+    --vc-bg-danger: #fef2f2;
+
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+    }
+
+    .vc-card {
+        width: 100%;
+        max-width: 640px;
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+    }
+
+    /* ---------- Header ---------- */
+    .vc-header {
+        padding: 24px 28px;
+        background: linear-gradient(135deg, var(--vc-primary), var(--vc-primary-dark));
+        color: #fff;
+    }
+
+    .vc-header h1 {
+        margin: 0 0 6px;
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .vc-header p {
+        margin: 0;
+        font-size: 0.9rem;
+        opacity: 0.9;
+    }
+
+    .vc-header strong {
+        font-weight: 700;
+        opacity: 1;
+    }
+
+    .vc-form {
+        padding: 28px;
+    }
+
+    .vc-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-bottom: 20px;
+        flex: 1;
+    }
+
+    .vc-row {
+        display: flex;
+        gap: 16px;
+    }
+
+    .vc-label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--vc-text);
+    }
+
+    .vc-input {
+        width: 100%;
+        padding: 10px 14px;
+        font-size: 1rem;
+        color: var(--vc-text);
+        background: #fff;
+        border: 1px solid var(--vc-border);
+        border-radius: 10px;
+        transition: border-color 0.15s, box-shadow 0.15s;
+        box-sizing: border-box;
+    }
+
+    .vc-input::placeholder {
+        color: #9ca3af;
+    }
+
+    .vc-input:focus {
+        outline: none;
+        border-color: var(--vc-primary);
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+    }
+
+    .vc-input.input-validation-error {
+        border-color: var(--vc-danger);
+        background: var(--vc-bg-danger);
+    }
+
+    .vc-error,
+    .vc-error.field-validation-error {
+        min-height: 1em;
+        font-size: 0.8rem;
+        color: var(--vc-danger);
+    }
+
+    .vc-alert,
+    .vc-alert.validation-summary-errors {
+        margin-bottom: 20px;
+        padding: 12px 16px;
+        font-size: 0.9rem;
+        color: var(--vc-danger);
+        background: var(--vc-bg-danger);
+        border: 1px solid #fecaca;
+        border-radius: 10px;
+    }
+
+    .vc-alert.validation-summary-valid {
+        display: none;
+    }
+
+    .vc-alert ul {
+        margin: 0;
+        padding-left: 18px;
+    }
+
+    .vc-success {
+        margin-bottom: 20px;
+        padding: 12px 16px;
+        font-size: 0.9rem;
+        color: #166534;
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        border-radius: 10px;
+    }
+
+    .vc-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-top: 8px;
+        padding-top: 20px;
+        border-top: 1px solid #f3f4f6;
+    }
+
+    .vc-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 22px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        text-decoration: none;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: background 0.15s, transform 0.05s;
+    }
+
+    .vc-btn:active {
+        transform: translateY(1px);
+    }
+
+    .vc-btn-primary {
+        color: #fff;
+        background: var(--vc-primary);
+    }
+
+    .vc-btn-primary:hover {
+        background: var(--vc-primary-dark);
+    }
+
+    .vc-btn-secondary {
+        color: var(--vc-text);
+        background: #fff;
+        border-color: var(--vc-border);
+    }
+
+    .vc-btn-secondary:hover {
+        background: #f9fafb;
+    }
+
+</style>
+<div class="vc-page">
+    <div class="vc-card">
+        <div class="vc-header">
+            <h1>Chỉnh sửa cụm sân</h1>
+            <p>Cập nhật thông tin cơ bản của <strong>@Model.Name</strong>.</p>
+        </div>
+
+        <form asp-action="Edit" method="post" class="vc-form">
+            <input type="hidden" asp-for="Id" />
+            <div asp-validation-summary="ModelOnly" class="vc-alert"></div>
+
+            <div class="vc-group">
+                <label asp-for="Name" class="vc-label"></label>
+                <input asp-for="Name" class="vc-input" placeholder="VD: Sân bóng Thành Công" autofocus />
+                <span asp-validation-for="Name" class="vc-error"></span>
+            </div>
+
+            <div class="vc-group">
+                <label asp-for="Address" class="vc-label"></label>
+                <input asp-for="Address" class="vc-input" placeholder="Số nhà, đường, quận/huyện, tỉnh/thành" />
+                <span asp-validation-for="Address" class="vc-error"></span>
+            </div>
+
+            <div class="vc-group">
+                <label asp-for="Phone" class="vc-label"></label>
+                <input asp-for="Phone" class="vc-input" placeholder="0901234567" inputmode="tel" />
+                <span asp-validation-for="Phone" class="vc-error"></span>
+            </div>
+
+            <div class="vc-row">
+                <div class="vc-group">
+                    <label asp-for="OpenTime" class="vc-label"></label>
+                    <input asp-for="OpenTime" class="vc-input" />
+                    <span asp-validation-for="OpenTime" class="vc-error"></span>
+                </div>
+
+                <div class="vc-group">
+                    <label asp-for="CloseTime" class="vc-label"></label>
+                    <input asp-for="CloseTime" class="vc-input" />
+                    <span asp-validation-for="CloseTime" class="vc-error"></span>
+                </div>
+            </div>
+
+            <div class="vc-actions">
+                <a asp-action="Index" class="vc-btn vc-btn-secondary">Hủy</a>
+                <button type="submit" class="vc-btn vc-btn-primary">Lưu thay đổi</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

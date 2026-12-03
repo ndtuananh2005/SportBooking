@@ -125,5 +125,9 @@ wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\uploads\21bae799cbe84926850b0fd727103d88.jpg
+wwwroot\uploads\331bc18f87e54159ad59939fed60e641.jpg
+wwwroot\uploads\67fad9017e834f6e8098c7e750766eba.jpg
+wwwroot\uploads\9c4a6197867d40f687f9fe50aad49e0e.jpg
 wwwroot\uploads\san1.jpg
 wwwroot\uploads\san2.jpg

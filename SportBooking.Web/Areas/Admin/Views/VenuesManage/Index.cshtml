@@ -178,6 +178,14 @@
                                            title="Chỉnh sửa">
                                             <i class="bi bi-pencil-square"></i>
                                         </a>
+                                        <a class="btn btn-outline-secondary"
+                                           asp-area="Admin"
+                                           asp-controller="FieldsManage"
+                                           asp-action="Create"
+                                           asp-route-venueId="@item.Id"
+                                           title="Thêm sân con">
+                                            <i class="bi bi-plus-lg"></i>
+                                        </a>
                                         <a class="btn btn-outline-danger"
                                            asp-area="Admin"
                                            asp-controller="VenuesManage"
@@ -211,4 +219,11 @@
             });
         });
     </script>
+
+    @if (TempData["Success"] != null)
+    {
+        <script>
+            alert(@Json.Serialize(TempData["Success"]));
+        </script>
+    }
 }

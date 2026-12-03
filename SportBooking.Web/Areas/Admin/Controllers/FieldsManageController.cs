@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using SportBooking.Application.Fields;
 using SportBooking.Application.Fields.Dtos;
+using SportBooking.Domain.Entities;
 using SportBooking.Web.Areas.Admin.Models;
 using SportBooking.Web.Models;
 using System.Linq;
@@ -34,7 +35,7 @@ namespace SportBooking.Web.Areas.Admin.Controllers
 
             return View(viewModel);
         }
-        [HttpPost]
+        //[HttpPost]
         public async Task<IActionResult> Delete(int id, CancellationToken ct)
         {
             if (HttpContext.Session.GetString("UserRole") != Domain.Enums.UserRole.Admin.ToString())
@@ -98,38 +99,56 @@ namespace SportBooking.Web.Areas.Admin.Controllers
             TempData["Success"] = "Cập nhật sân thành công.";
             return RedirectToAction("Index");
         }
-
-        [HttpGet]
-        public async Task<IActionResult> Create(CancellationToken ct)
+        bool IsAdmin()
         {
-            if (HttpContext.Session.GetString("UserRole") != Domain.Enums.UserRole.Admin.ToString())
-                return NotFound();
-            return View(new AdminFieldsViewModel());
+            return HttpContext.Session.GetString("UserRole") == Domain.Enums.UserRole.Admin.ToString();
+        }
+        [HttpGet]
+        public IActionResult Create(int venueId)
+        {
+            if (!IsAdmin()) return NotFound();
+            if (venueId <= 0) return NotFound();
+            ViewBag.VenueId = venueId;
+
+            return View(new CreateFieldViewModel { VenueId = venueId });
         }
 
         [HttpPost, ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create(AdminFieldsViewModel model, CancellationToken ct)
+        public async Task<IActionResult> Create(CreateFieldViewModel model, CancellationToken ct)
         {
-            if (HttpContext.Session.GetString("UserRole") != Domain.Enums.UserRole.Admin.ToString())
-                return NotFound();
+
+            if (model.ImageFile is { Length: > 0 })
+            {
+                var ext = Path.GetExtension(model.ImageFile.FileName).ToLowerInvariant();
+                string[] allowed = { ".jpg", ".jpeg", ".png", ".webp" };
+
+                if (!allowed.Contains(ext))
+                    ModelState.AddModelError(nameof(model.ImageFile), "Chỉ chấp nhận ảnh .jpg, .jpeg, .png, .webp");
+                else if (model.ImageFile.Length > 2 * 1024 * 1024)
+                    ModelState.AddModelError(nameof(model.ImageFile), "Ảnh tối đa 2MB");
+            }
+
             if (!ModelState.IsValid)
-            {
                 return View(model);
-            }
+
+            await using var imageStream = model.ImageFile is { Length: > 0 }
+                ? model.ImageFile.OpenReadStream()
+                : null;
+
             var dto = new CreateFieldDto(
-                Name: model.FieldName,
-                FieldType: model.FieldType,
-                ImageContent: model.ImageContent,
-                OriginalFileName: model.ImageUrl,
-                IsActive: model.isActive
+                Name: model.FieldName.Trim(),
+                FieldType: model.FieldType.Value,
+                ImageContent: imageStream,
+                OriginalFileName: model.ImageFile?.FileName,
+                IsActive: model.IsActive
             );
-            var result = await _service.CreateFieldAsync(model.id, dto, ct);
-            if (result == null)
-            {
-                return NotFound();
-            }
+
+            var result = await _service.CreateFieldAsync(model.VenueId, dto, ct);
+            if (result == null) return NotFound();
+            ViewBag.VenueId = model.VenueId;
+
             TempData["Success"] = "Tạo sân thành công.";
-            return RedirectToAction("Index");
+            return RedirectToAction(nameof(Index));
         }
     }
 }

@@ -49,16 +49,21 @@ namespace SportBooking.Application.Fields
         );
         public async Task<FieldDto> CreateFieldAsync(int venueId, CreateFieldDto dto, CancellationToken ct = default)
         {
-            var venueexists = await _ctx.Fields
-                .FirstOrDefaultAsync(x => x.VenueId == venueId) ?? throw new NotFoundException("Không tìm thấy sân cha");
-            
+            var venueName = await _ctx.Venues
+                            .Where(x => x.Id == venueId) 
+                            .Select(x => x.Name)
+                            .FirstOrDefaultAsync(ct)
+                            ?? throw new NotFoundException("Không tìm thấy sân cha");
+
+
+
             string? uploadedImageUrl = null;
             if (dto.ImageContent != null && !string.IsNullOrWhiteSpace(dto.OriginalFileName))
             {
                 uploadedImageUrl = await _img.UploadImageAsync(
                     dto.ImageContent,
                     dto.OriginalFileName,
-                    "fields",
+                    "",
                     ct);
             }
             var model = new Field
@@ -74,7 +79,7 @@ namespace SportBooking.Application.Fields
 
             await _ctx.SaveChangesAsync();
 
-            return ToDto1(model);
+            return new FieldDto(model.Id, venueName, model.Name, model.FieldType, model.IsActive, model.ImageUrl);
         }
 
         public async Task<FieldDto> EditFieldAsync(int id, CancellationToken ct = default)
@@ -84,7 +89,30 @@ namespace SportBooking.Application.Fields
 
         public async Task<FieldDto> DeleteFieldAsync(int id, CancellationToken ct = default)
         {
-            throw new NotImplementedException();
+            var field = await _ctx.Fields
+       .Include(f => f.Venue)
+       .FirstOrDefaultAsync(f => f.Id == id, ct)
+       ?? throw new NotFoundException("Không tìm thấy sân");
+
+            var dto = ToDto1(field); 
+
+            var fieldPrices = await _ctx.FieldPrices
+                .Where(fp => fp.FieldId == id)
+                .ToListAsync(ct);
+
+            _ctx.FieldPrices.RemoveRange(fieldPrices);
+            _ctx.Fields.Remove(field);
+
+            try
+            {
+                await _ctx.SaveChangesAsync(ct);
+            }
+            catch (DbUpdateException)
+            {
+                throw new BusinessException("Không thể xóa sân này vì vẫn còn dữ liệu liên quan.");
+            }
+
+            return dto;
         }
 
         public async Task<IReadOnlyList<FieldDto>> GetAllFieldsAsync(CancellationToken ct = default)

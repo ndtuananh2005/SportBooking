@@ -1,8 +1,269 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Trang chủ";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<style>
+    :root {
+        --sb-navy: #163d72;
+        --sb-navy-dark: #0f2c54;
+        --sb-yellow: #f7b500;
+        --sb-yellow-hover: #e0a300;
+        --sb-text: #1f2937;
+        --sb-muted: #6b7280;
+    }
+
+    .sb-hero {
+        position: relative;
+        min-height: 440px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+        padding: 64px 16px;
+        background: linear-gradient(rgba(10, 22, 40, 0.65), rgba(10, 22, 40, 0.72)),
+                    url('/uploads/san1.jpg') center/cover no-repeat;
+    }
+
+    .sb-hero-content {
+        width: 100%;
+        max-width: 920px;
+    }
+
+    .sb-hero-stars {
+        color: var(--sb-yellow);
+        font-size: 0.75rem;
+        letter-spacing: 6px;
+        margin-bottom: 10px;
+    }
+
+    .sb-hero-title {
+        font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+    }
+
+    .sb-hero-subtitle {
+        font-size: 0.95rem;
+        color: rgba(255, 255, 255, 0.88);
+        margin-bottom: 28px;
+    }
+
+    .sb-search-bar {
+        display: flex;
+        align-items: stretch;
+        background: #fff;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        max-width: 820px;
+        margin: 0 auto;
+    }
+
+    .sb-search-bar .sb-field {
+        flex: 1;
+        border: none;
+        border-right: 1px solid #e5e7eb;
+        padding: 13px 16px;
+        font-size: 0.92rem;
+        color: var(--sb-text);
+        outline: none;
+        background: #fff;
+    }
+
+    .sb-search-bar .sb-field:last-of-type {
+        border-right: none;
+    }
+
+    .sb-search-bar .sb-btn-search {
+        background: var(--sb-yellow);
+        color: #fff;
+        font-weight: 700;
+        border: none;
+        padding: 0 28px;
+        font-size: 0.95rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 0.15s;
+    }
+
+    .sb-search-bar .sb-btn-search:hover {
+        background: var(--sb-yellow-hover);
+    }
+
+    .sb-features {
+        background: #fff;
+        padding: 64px 0;
+    }
+
+    .sb-feature-item {
+        text-align: center;
+        padding: 12px 28px;
+    }
+
+    .sb-feature-icon {
+        font-size: 2.6rem;
+        color: var(--sb-navy);
+        margin-bottom: 14px;
+        display: inline-block;
+    }
+
+    .sb-feature-title {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--sb-text);
+        margin-bottom: 8px;
+    }
+
+    .sb-feature-desc {
+        font-size: 0.875rem;
+        color: var(--sb-muted);
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    
+
+    .sb-partner-banner {
+        background: var(--sb-yellow);
+        padding: 36px 0;
+    }
+
+    .sb-partner-text {
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #111827;
+        line-height: 1.45;
+        margin: 0;
+    }
+
+    .sb-partner-form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .sb-partner-form input {
+        flex: 1 1 160px;
+        height: 42px;
+        border: none;
+        border-radius: 4px;
+        padding: 0 14px;
+        font-size: 0.9rem;
+        outline: none;
+    }
+
+    .sb-partner-form input:focus {
+        box-shadow: 0 0 0 2px rgba(22, 61, 114, 0.35);
+    }
+
+    .sb-btn-navy {
+        height: 42px;
+        padding: 0 26px;
+        background: var(--sb-navy);
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: background 0.15s;
+    }
+
+    .sb-btn-navy:hover {
+        background: var(--sb-navy-dark);
+    }
+
+    
+</style>
+
+<section class="sb-hero">
+    <div class="sb-hero-content">
+        <div class="sb-hero-stars">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+        <h1 class="sb-hero-title">Hệ thống hỗ trợ tìm kiếm sân bãi nhanh</h1>
+        <p class="sb-hero-subtitle">
+            Dữ liệu được cập nhật thường xuyên giúp người dùng tìm được sân phù hợp một cách nhanh nhất
+        </p>
+
+        @* <form asp-controller="Venues" asp-action="Index" method="get" class="sb-search-bar">
+            <select name="fieldType" class="sb-field">
+                <option value="">Lọc theo loại sân</option>
+                <option value="Sân 5">Sân 5 người</option>
+                <option value="Sân 7">Sân 7 người</option>
+                <option value="Sân 11">Sân 11 người</option>
+            </select>
+            <input type="text" name="keyword" class="sb-field" placeholder="Nhập tên sân hoặc địa chỉ..." />
+            <input type="text" name="area" class="sb-field" placeholder="Nhập khu vực" />
+            <button type="submit" class="sb-btn-search">
+                Tìm kiếm <i class="bi bi-search"></i>
+            </button>
+        </form> *@
+    </div>
+</section>
+
+<section class="sb-features">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4 sb-feature-col">
+                <div class="sb-feature-item">
+                    <i class="bi bi-geo-alt sb-feature-icon"></i>
+                    <h3 class="sb-feature-title">Tìm kiếm vị trí sân</h3>
+                    <p class="sb-feature-desc">
+                        Dữ liệu sân đấu dồi dào, liên tục cập nhật, giúp bạn dễ dàng tìm kiếm theo khu vực mong muốn.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 sb-feature-col">
+                <div class="sb-feature-item">
+                    <i class="bi bi-calendar2-check sb-feature-icon"></i>
+                    <h3 class="sb-feature-title">Đặt lịch online</h3>
+                    <p class="sb-feature-desc">
+                        Không cần đến trực tiếp, không cần gọi điện đặt lịch, bạn hoàn toàn có thể đặt sân ở bất kì đâu có Internet.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 sb-feature-col">
+                <div class="sb-feature-item">
+                    <i class="bi bi-people sb-feature-icon"></i>
+                    <h3 class="sb-feature-title">Tìm đối, bắt cặp đấu</h3>
+                    <p class="sb-feature-desc">
+                        Tìm kiếm, giao lưu các đội thi đấu thể thao, kết nối, xây dựng cộng đồng thể thao sôi nổi, mạnh mẽ.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@* <section class="sb-partner-banner">
+    <div class="container">
+        <div class="row align-items-center g-3">
+            <div class="col-lg-4">
+                <p class="sb-partner-text">
+                    Bạn muốn đăng ký sử dụng phần mềm quản lý sân MIỄN PHÍ?
+                </p>
+            </div>
+            <div class="col-lg-8">
+                <form asp-controller="Home" asp-action="RegisterPartner" method="post" class="sb-partner-form">
+                    <input type="text" name="FullName" placeholder="Họ & tên *" required />
+                    <input type="tel" name="Phone" placeholder="Số điện thoại *" required />
+                    <input type="email" name="Email" placeholder="Email" />
+                    <button type="submit" class="sb-btn-navy">GỬI</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section> *@
